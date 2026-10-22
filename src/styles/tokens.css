@@ -1,0 +1,157 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap");
+@import url("https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css");
+
+:root {
+  --bg-darkest: #07090e;
+  --bg-primary: #0b0f17;
+  --bg-secondary: #111724;
+  --bg-tertiary: #182133;
+  --glass-bg: rgb(0 0 0 / 60%);
+  --glass-bg-subtle: rgba(255, 255, 255, 0.035);
+  --glass-bg-active: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.05);
+  --glass-border-light: rgba(255, 255, 255, 0.16);
+  --glass-blur: blur(24px);
+  --glass-blur-sm: blur(12px);
+  --glass-shadow: 0 16px 40px -8px rgba(0, 0, 0, 0.6);
+  --glass-glow: 0 0 35px -5px rgba(148, 210, 189, 0.15);
+  --accent-sage: #94d2bd;
+  --accent-sage-soft: rgba(148, 210, 189, 0.15);
+  --accent-gold: #e9d8a6;
+  --accent-gold-soft: rgba(233, 216, 166, 0.15);
+  --accent-lavender: #c4b5fd;
+  --accent-lavender-soft: rgba(196, 181, 253, 0.15);
+  --accent-terracotta: #ee9b00;
+  --accent-cyan: #70d6ff;
+  --color-success: #52b788;
+  --color-warning: #f4a261;
+  --color-danger: #e76f51;
+  --text-primary: #f8fafc;
+  --text-secondary: #9aa0a8;
+  --text-muted: #64748b;
+  --text-inverse: #07090e;
+  --font-display: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
+  --text-2xs: calc(11px * var(--font-scale, 1));
+  --text-label: calc(12px * var(--font-scale, 1));
+  --text-xs: calc(13px * var(--font-scale, 1));
+  --text-sm: calc(14px * var(--font-scale, 1));
+  --text-base: calc(0.938rem * var(--font-scale, 1));
+  --text-md: calc(1.063rem * var(--font-scale, 1));
+  --text-lg: calc(1.25rem * var(--font-scale, 1));
+  --text-xl: calc(1.5rem * var(--font-scale, 1));
+  --text-2xl: calc(1.875rem * var(--font-scale, 1));
+  --text-3xl: calc(2.25rem * var(--font-scale, 1));
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 30px;
+  --radius-full: 9999px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --nav-height: 72px;
+  --header-height: 50px;
+  --transition-fast: 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-smooth: 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+  --font-scale: 1;
+  --motion-factor: 1;
+  --surface-card: #111724;
+  --stage-primary: rgba(148, 210, 189, 0.55);
+  --stage-secondary: rgba(196, 181, 253, 0.45);
+  --stage-accent: rgba(233, 216, 166, 0.35);
+}
+
+body.high-contrast {
+  --bg-darkest: #000000;
+  --bg-primary: #000000;
+  --bg-secondary: #0a0a0a;
+  --bg-tertiary: #141414;
+  --surface-card: #0a0a0a;
+  --glass-bg: rgba(10, 10, 10, 0.95);
+  --glass-bg-subtle: rgba(255, 255, 255, 0.08);
+  --glass-bg-active: rgba(255, 255, 255, 0.14);
+  --glass-border: rgba(255, 255, 255, 0.4);
+  --glass-border-light: #ffffff;
+  --text-primary: #ffffff;
+  --text-secondary: #d4d4d8;
+  --text-muted: #a1a1aa;
+  --text-inverse: #000000;
+  --accent-sage: #4ade80;
+  --accent-sage-soft: rgba(74, 222, 128, 0.22);
+  --accent-gold: #fde047;
+  --accent-gold-soft: rgba(253, 224, 71, 0.2);
+  --accent-lavender: #d8b4fe;
+  --accent-lavender-soft: rgba(216, 180, 254, 0.2);
+  --accent-cyan: #67e8f9;
+  --color-success: #4ade80;
+  --color-warning: #fde047;
+  --color-danger: #f87171;
+}
+
+body.high-contrast button,
+body.high-contrast a,
+body.high-contrast input,
+body.high-contrast textarea,
+body.high-contrast select {
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+body.high-contrast *:focus-visible {
+  outline-color: #4ade80;
+}
+
+body.reduce-motion {
+  --motion-factor: 0;
+  --transition-fast: 0.01s;
+  --transition-smooth: 0.01s;
+}
+
+body.reduce-motion *,
+body.reduce-motion *::before,
+body.reduce-motion *::after {
+  animation-duration: 0.001s !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001s !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-factor: 0;
+    --transition-fast: 0.01s;
+    --transition-smooth: 0.01s;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001s !important;
+  }
+}
+
+body.dyslexia-friendly {
+  --font-sans: "Comic Sans MS", "Trebuchet MS", -apple-system, sans-serif;
+  --font-display: "Comic Sans MS", "Trebuchet MS", -apple-system, sans-serif;
+  font-family: var(--font-sans) !important;
+  letter-spacing: 0.04em !important;
+  word-spacing: 0.12em !important;
+  line-height: 1.85 !important;
+}
+
+body.dyslexia-friendly p,
+body.dyslexia-friendly span,
+body.dyslexia-friendly h1,
+body.dyslexia-friendly h2,
+body.dyslexia-friendly h3,
+body.dyslexia-friendly h4,
+body.dyslexia-friendly button,
+body.dyslexia-friendly a {
+  letter-spacing: 0.04em !important;
+  word-spacing: 0.12em !important;
+}
+
+body.highlight-focus *:focus-visible {
+  outline: 3px solid #4ade80 !important;
+  outline-offset: 3px !important;
+}

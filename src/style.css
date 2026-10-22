@@ -1,0 +1,179 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .glass-panel {
+    background: var(--glass-bg-subtle);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: var(--glass-blur);
+    border-radius: var(--radius-md);
+  }
+
+  .glass-panel-active {
+    background: var(--glass-bg-active);
+    border-color: var(--glass-border-light);
+  }
+
+  .btn-primary {
+    @apply inline-flex w-full items-center justify-center rounded-full px-5 py-3 text-sm font-semibold transition;
+    background: linear-gradient(135deg, var(--accent-sage), #52b788);
+    color: var(--text-inverse, #07090e);
+  }
+
+  .btn-primary:hover {
+    filter: brightness(1.08);
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-full border px-4 py-2 text-sm font-medium transition;
+    border-color: var(--glass-border-light);
+    background: var(--glass-bg-subtle);
+    color: var(--text-primary);
+  }
+
+  .btn-dark {
+    @apply inline-flex items-center justify-center rounded-full px-4 py-2 text-sm font-semibold;
+    background: rgba(0, 0, 0, 0.5);
+    color: var(--text-primary);
+    border: 1px solid var(--glass-border);
+  }
+
+  .chip-btn {
+    @apply shrink-0 rounded-full px-4 py-2 text-xs font-medium transition;
+    background: var(--glass-bg-subtle);
+    border: 1px solid var(--glass-border);
+    color: var(--text-secondary);
+  }
+
+  .chip-btn.active {
+    background: var(--accent-sage-soft);
+    border-color: var(--accent-sage);
+    color: var(--accent-sage);
+  }
+
+  .badge-available {
+    @apply rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide;
+    background: var(--accent-sage-soft);
+    color: var(--accent-sage);
+  }
+
+  .badge-rented {
+    @apply rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide;
+    background: rgba(231, 111, 81, 0.2);
+    color: var(--color-danger);
+  }
+
+  .section-scroll {
+    @apply flex gap-3 overflow-x-auto pb-1;
+    scroll-snap-type: x mandatory;
+  }
+
+  .section-scroll > * {
+    scroll-snap-align: start;
+  }
+
+  .page-content {
+    @apply flex flex-col gap-6 px-4 pb-28 pt-4;
+  }
+
+  .detail-price-bar {
+    @apply fixed bottom-[calc(var(--nav-height)+8px)] left-1/2 z-30 flex w-full max-w-shell -translate-x-1/2 items-center justify-between gap-3 px-4;
+  }
+
+  .detail-price-bar-inner {
+    @apply glass-panel flex w-full items-center justify-between gap-3 px-4 py-3;
+  }
+}
+
+.app-shell {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 480px;
+  min-height: 100dvh;
+  margin: 0 auto;
+  background: var(--bg-primary);
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.85);
+}
+
+.app-shell--auth {
+  max-width: none;
+  background: transparent;
+  box-shadow: none;
+  border: none;
+  margin: 0;
+}
+
+@media (min-width: 641px) {
+  .app-shell {
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--glass-border);
+    min-height: calc(100dvh - 32px);
+    margin-top: 16px;
+    margin-bottom: 16px;
+  }
+
+  .app-shell--auth {
+    border-radius: 0;
+    border: none;
+    min-height: 100dvh;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+}
+
+.ambient-background {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: #000;
+  overflow: hidden;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  background: transparent;
+  backdrop-filter: var(--glass-blur-sm);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-full);
+}
+
+.search-bar:focus-within {
+  border-color: var(--accent-sage);
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: var(--text-muted);
+}
+
+@keyframes logoPulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.06); opacity: 0.92; }
+}
+
+.logo-anim {
+  animation: logoPulse 3s ease-in-out infinite;
+}
+
+body.reduce-motion .logo-anim {
+  animation: none;
+}
+
+body.highlight-focus :focus-visible {
+  outline: 3px solid var(--accent-gold);
+  outline-offset: 4px;
+}

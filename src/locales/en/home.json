@@ -1,0 +1,32 @@
+{
+  "home.section.ourArtist": "OUR ARTIST",
+  "home.section.ourArtistAria": "Young Artist Spotlight",
+  "home.section.artSpotlight": "Art Spotlight",
+  "home.section.artSpotlightAria": "Featured Artworks",
+  "home.section.newArtwork": "NEW ARTWORK",
+  "home.section.newArtworkSub": "Latest Curated Works",
+  "home.section.newArtworkAria": "New Artwork",
+  "home.section.foundHaven": "FOUND HAVEN",
+  "home.section.foundHavenSub": "A Sanctuary for Exploration & Peace",
+  "home.section.foundHavenAria": "Found Haven",
+  "home.section.discover": "Discover",
+  "home.section.literasi": "LITERACY",
+  "home.section.literasiSub": "Articles & Art Insights",
+  "home.section.literasiAria": "Literacy",
+  "home.link.viewMore": "View More",
+  "home.link.curatorSelection": "Curator's Selection",
+  "home.banner.midAlt": "World Day for Cultural Diversity",
+  "home.banner.footerAlt": "We Rise by Lifting Others",
+
+  "home.loadingArtists": "Loading artists",
+  "home.loadingSection": "Loading section",
+
+  "home.empty.artists.title": "No featured artists",
+  "home.empty.artists.subtitle": "Check back later",
+  "home.empty.spotlight.title": "No spotlight artworks",
+  "home.empty.newArt.title": "No new artworks",
+  "home.empty.foundHaven.title": "No artworks in this section",
+  "home.empty.bento.title": "Nothing to discover",
+  "home.empty.literasi.title": "No articles",
+  "home.empty.section.subtitle": "Content will appear once curated"
+}

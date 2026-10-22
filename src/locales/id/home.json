@@ -1,0 +1,32 @@
+{
+  "home.section.ourArtist": "SENIMAN KAMI",
+  "home.section.ourArtistAria": "Sorotan Seniman Cilik",
+  "home.section.artSpotlight": "SOROTAN KARYA",
+  "home.section.artSpotlightAria": "Sorotan Karya",
+  "home.section.newArtwork": "KARYA TERBARU",
+  "home.section.newArtworkSub": "Karya Terbaru Terkurasi",
+  "home.section.newArtworkAria": "Karya Terbaru",
+  "home.section.foundHaven": "SUAKA KETENANGAN",
+  "home.section.foundHavenSub": "Suaka Eksplorasi & Kedamaian Jiwa",
+  "home.section.foundHavenAria": "Suaka Ketenangan",
+  "home.section.discover": "JELAJAHI",
+  "home.section.literasi": "LITERASI",
+  "home.section.literasiSub": "Artikel & Wawasan Seni",
+  "home.section.literasiAria": "Literasi",
+  "home.link.viewMore": "Lihat Semua",
+  "home.link.curatorSelection": "Pilihan Kurator",
+  "home.banner.midAlt": "Hari Keanekaragaman Budaya Dunia",
+  "home.banner.footerAlt": "We Rise by Lifting Others",
+
+  "home.loadingArtists": "Memuat seniman",
+  "home.loadingSection": "Memuat bagian",
+
+  "home.empty.artists.title": "Belum ada seniman unggulan",
+  "home.empty.artists.subtitle": "Cek kembali nanti",
+  "home.empty.spotlight.title": "Belum ada sorotan karya",
+  "home.empty.newArt.title": "Belum ada karya terbaru",
+  "home.empty.foundHaven.title": "Belum ada karya di section ini",
+  "home.empty.bento.title": "Belum ada karya untuk dijelajahi",
+  "home.empty.literasi.title": "Belum ada artikel",
+  "home.empty.section.subtitle": "Konten akan muncul setelah dikurasi"
+}

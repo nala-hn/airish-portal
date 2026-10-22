@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="wallWarm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3e8dc"/>
+      <stop offset="100%" stop-color="#dcc9b8"/>
+    </linearGradient>
+    <linearGradient id="floorWarm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7a5c45"/>
+      <stop offset="100%" stop-color="#4a3628"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1080" fill="url(#wallWarm)"/>
+  <rect y="1080" width="1200" height="520" fill="url(#floorWarm)"/>
+  <rect y="1070" width="1200" height="14" fill="#c4a88a"/>
+  <ellipse cx="300" cy="920" rx="180" ry="40" fill="#000" opacity="0.08"/>
+  <rect x="760" y="200" width="280" height="180" rx="8" fill="#fff" opacity="0.15"/>
+</svg>

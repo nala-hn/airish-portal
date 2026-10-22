@@ -1,0 +1,211 @@
+.ui-feedback-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: var(--text-muted);
+}
+
+.ui-feedback-loading--inline {
+  padding: 8px 16px;
+  font-size: var(--text-label);
+}
+
+.ui-feedback-loading--section {
+  padding: 24px 16px;
+  font-size: var(--text-sm);
+}
+
+.ui-feedback-loading--page {
+  min-height: 40vh;
+  padding: 48px 16px;
+  font-size: var(--text-sm);
+}
+
+.ui-feedback-spinner {
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--glass-border);
+  border-top-color: var(--accent-sage);
+  border-radius: 50%;
+  animation: ui-feedback-spin 0.8s linear infinite;
+  flex-shrink: 0;
+}
+
+.ui-feedback-loading--inline .ui-feedback-spinner {
+  width: 16px;
+  height: 16px;
+}
+
+@keyframes ui-feedback-spin {
+  to { transform: rotate(360deg); }
+}
+
+.ui-feedback-empty,
+.ui-feedback-error {
+  text-align: center;
+  color: #f8fafc;
+}
+
+.ui-feedback-empty__box,
+.ui-feedback-error__box {
+  padding: 48px 20px;
+  border-radius: var(--radius-md);
+}
+
+.ui-feedback-empty--compact .ui-feedback-empty__box,
+.ui-feedback-error--compact .ui-feedback-error__box {
+  padding: 28px 16px;
+}
+
+.ui-feedback-empty__icon,
+.ui-feedback-error__icon {
+  font-size: var(--text-3xl);
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.ui-feedback-empty__icon {
+  color: var(--accent-sage);
+  opacity: 0.55;
+  animation: ui-feedback-empty-icon-in 0.55s ease 0.05s both;
+}
+
+@keyframes ui-feedback-empty-icon-in {
+  from {
+    opacity: 0.55;
+    color: #64748b;
+  }
+
+  to {
+    opacity: 0.95;
+    color: var(--accent-sage);
+  }
+}
+
+@keyframes ui-feedback-empty-title-in {
+  from {
+    color: #71717a;
+    -webkit-text-fill-color: #71717a;
+  }
+
+  to {
+    color: #ffffff;
+    -webkit-text-fill-color: #ffffff;
+  }
+}
+
+@keyframes ui-feedback-empty-desc-in {
+  from {
+    color: #64748b;
+    -webkit-text-fill-color: #64748b;
+  }
+
+  to {
+    color: #cbd5e1;
+    -webkit-text-fill-color: #cbd5e1;
+  }
+}
+
+.ui-feedback-error__icon {
+  color: var(--color-danger, #ef4444);
+  opacity: 0.9;
+}
+
+.ui-feedback-empty__title {
+  display: block;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: #71717a;
+  -webkit-text-fill-color: #71717a;
+  margin: 0 0 4px;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45);
+  animation: ui-feedback-empty-title-in 0.65s ease 0.12s both;
+}
+
+.ui-feedback-error__title {
+  display: block;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: #f8fafc;
+  -webkit-text-fill-color: #f8fafc;
+  margin: 0 0 4px;
+}
+
+.ui-feedback-empty__desc {
+  display: block;
+  font-size: var(--text-label);
+  color: #64748b;
+  -webkit-text-fill-color: #64748b;
+  margin: 0;
+  line-height: 1.5;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.4);
+  animation: ui-feedback-empty-desc-in 0.65s ease 0.22s both;
+}
+
+.ui-feedback-error__message {
+  display: block;
+  font-size: var(--text-label);
+  color: var(--color-danger, #ef4444);
+  -webkit-text-fill-color: var(--color-danger, #ef4444);
+  margin: 4px 0 0;
+  line-height: 1.5;
+}
+
+.ui-feedback-error__box {
+  background: var(--glass-bg-subtle);
+  border: 1px solid var(--glass-border);
+}
+
+.ui-feedback__action {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+body.high-contrast .ui-feedback-empty__icon {
+  opacity: 1;
+  animation: none;
+  color: var(--accent-sage);
+}
+
+body.high-contrast .ui-feedback-empty__title,
+body.high-contrast .ui-feedback-error__title {
+  animation: none;
+  color: #ffffff;
+  -webkit-text-fill-color: #ffffff;
+}
+
+body.high-contrast .ui-feedback-empty__desc {
+  animation: none;
+  color: #d4d4d8;
+  -webkit-text-fill-color: #d4d4d8;
+}
+
+body.reduce-motion .ui-feedback-empty__icon {
+  animation: none;
+  opacity: 0.95;
+  color: var(--accent-sage);
+}
+
+body.reduce-motion .ui-feedback-empty__title {
+  animation: none;
+  color: #ffffff;
+  -webkit-text-fill-color: #ffffff;
+}
+
+body.reduce-motion .ui-feedback-empty__desc {
+  animation: none;
+  color: #cbd5e1;
+  -webkit-text-fill-color: #cbd5e1;
+}
+
+body.high-contrast .ui-feedback-error__box {
+  border-color: var(--text-primary);
+}
+
+body.high-contrast .ui-feedback-error__message {
+  color: var(--text-primary);
+}

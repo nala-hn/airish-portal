@@ -1,0 +1,699 @@
+/* ==========================================================================
+   AIRISH - Corporate & ESG Solutions Stylesheet (css/corporate.css)
+   ========================================================================== */
+
+.corporate-header-title {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.corporate-header-btn {
+  font-size: 0.7rem;
+  padding: 6px 12px;
+}
+
+/* Hero Section */
+.corporate-badge {
+  margin-bottom: 8px;
+  display: inline-block;
+}
+
+.corporate-hero-title {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.corporate-hero-desc {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-top: 8px;
+}
+
+.corporate-tag-rotated {
+  font-size: var(--text-xs);
+  color: var(--accent-sage);
+}
+
+/* Collabs & Corporate Layout Sections */
+.corporate-hero-section {
+  margin-bottom: 24px;
+}
+
+.corporate-packages-section {
+  margin-bottom: 28px;
+}
+
+.corporate-generator-section {
+  margin-bottom: 0px;
+}
+
+#tabCollabs .section-header {
+  margin-bottom: 14px;
+}
+
+#tabCollabs .section-title {
+  font-size: var(--text-base);
+  font-weight: 700;
+}
+
+#tabCollabs .corporate-slider-header .form-label {
+  font-size: var(--text-xs);
+}
+
+#corporatePackagesContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Package Card Classes (replacing inline styles) */
+.corporate-pkg-card {
+  padding: 20px;
+  border: 1px solid var(--glass-border);
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: var(--glass-blur);
+  border-radius: var(--radius-md);
+}
+
+.corporate-pkg-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 16px;
+  gap: 12px;
+}
+
+.corporate-pkg-header>div:first-child {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+}
+
+.corporate-pkg-badge {
+  font-size: 0.65rem;
+  font-weight: 800;
+  background: var(--accent-sage);
+  color: #000000;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  margin-bottom: 2px;
+  display: inline-block;
+}
+
+.corporate-pkg-title {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+
+.corporate-pkg-pricing {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.corporate-pkg-price {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--accent-sage);
+  display: block;
+  margin-top: -10px;
+}
+
+.corporate-pkg-artworks {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.corporate-pkg-benefits {
+  margin: 20px 0;
+  margin-top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+}
+
+.corporate-pkg-benefit-item {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.corporate-pkg-check {
+  color: var(--accent-sage);
+  font-weight: 800;
+}
+
+.corporate-pkg-impact-box {
+  padding: 10px 20px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: var(--radius-sm);
+  margin-bottom: 16px;
+  border-left: 0;
+}
+
+.corporate-pkg-impact-label {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--accent-gold);
+  display: block;
+}
+
+.corporate-pkg-impact-text {
+  font-size: var(--text-md);
+  color: var(--text-primary);
+}
+
+/* Luxury Dark Rotating Borderspin CTA Button (Matches #btnDetailOpenRentalSheet) */
+.btn-select-corp-pkg {
+  position: relative;
+  width: 100%;
+  padding: 15px 25px;
+  text-transform: uppercase;
+  letter-spacing: 1.3px;
+  border-radius: var(--radius-full);
+  background: #12171e !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: var(--text-primary) !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  z-index: 2;
+  transition: all var(--transition-fast);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 500;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-user-select: none;
+  overflow: hidden;
+  box-shadow: none;
+  box-sizing: border-box;
+}
+
+/* Single-Beam White Rotating Borderspin */
+.btn-select-corp-pkg::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(250%, 600px);
+  height: max(250%, 600px);
+  background: conic-gradient(from 0deg,
+      transparent 0deg,
+      transparent 300deg,
+      rgba(255, 255, 255, 0.2) 330deg,
+      rgba(255, 255, 255, 0.7) 350deg,
+      #ffffff 360deg);
+  transform: translate(-50%, -50%) rotate(0deg);
+  animation: webarBorderSpin 3.2s linear infinite;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Inner Mask to reveal crisp 1.5px single border stroke */
+.btn-select-corp-pkg::after {
+  content: '';
+  position: absolute;
+  inset: 1.5px;
+  background: rgba(12, 16, 24, 0.92);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border-radius: var(--radius-full);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.btn-select-corp-pkg>* {
+  position: relative;
+  z-index: 2;
+}
+
+.btn-select-corp-pkg:hover {
+  border-color: rgba(255, 255, 255, 0.35) !important;
+  color: #ffffff !important;
+  transform: scale(1.02);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5), 0 0 25px rgba(255, 255, 255, 0.2);
+}
+
+.btn-select-corp-pkg:hover::before {
+  animation-duration: 1.8s;
+}
+
+.btn-select-corp-pkg:hover::after {
+  background: rgba(18, 24, 38, 0.92);
+}
+
+.btn-select-corp-pkg i {
+  font-size: var(--text-md) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@keyframes webarBorderSpin {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+/* Calculator Section */
+.corporate-calc-card {
+  padding: 20px;
+  border: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: var(--glass-blur);
+  border-radius: var(--radius-md);
+
+}
+
+.corporate-calc-title {
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.corporate-calc-desc {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.corporate-slider-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 6px;
+}
+
+#roomCountVal {
+  color: var(--accent-sage);
+  font-size: var(--text-sm);
+}
+
+#roomCountSlider {
+  width: 100%;
+  height: 6px;
+}
+
+.corporate-calc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.corporate-calc-box {
+  background: var(--bg-darkest);
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--glass-border);
+}
+
+.corporate-calc-label {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  display: block;
+}
+
+#estMonthlyPrice {
+  font-size: 1.1rem;
+  color: var(--accent-sage);
+  display: block;
+}
+
+#estTaxDeduction {
+  font-size: 1.1rem;
+  color: var(--accent-gold);
+  display: block;
+}
+
+.corporate-calc-unit {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+}
+
+.corporate-calc-btn {
+  margin-top: 14px;
+}
+
+
+.corporate-generator-card {
+  padding: 20px;
+  border: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: var(--glass-blur);
+  border-radius: var(--radius-md);
+}
+
+.corporate-generator-desc {
+  font-size: var(--text-base);
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.corporate-input-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+#esgArtCount {
+  background: #12171e !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  padding: 15px;
+  padding-left: 25px;
+  font-size: var(--text-md);
+  font-weight: 600;
+}
+
+#esgDuration {
+  background-color: #12171e !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239ca3af' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 20px center !important;
+  background-size: 16px 16px !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  padding: 15px 48px 15px 25px;
+  font-size: var(--text-md);
+  font-weight: 600;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  cursor: pointer;
+}
+
+.corporate-live-impact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 0;
+}
+
+.corporate-impact-box-sage {
+  text-align: center;
+  background: rgba(148, 210, 189, 0.08);
+  padding: 12px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(148, 210, 189, 0.2);
+}
+
+.corporate-impact-box-lavender {
+  text-align: center;
+  background: rgba(196, 181, 253, 0.08);
+  padding: 12px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(196, 181, 253, 0.2);
+}
+
+.corporate-impact-box-gold {
+  text-align: center;
+  background: rgba(233, 216, 166, 0.08);
+  padding: 12px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(233, 216, 166, 0.2);
+}
+
+.corporate-impact-box-cyan {
+  text-align: center;
+  background: rgba(112, 214, 255, 0.08);
+  padding: 12px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(112, 214, 255, 0.2);
+}
+
+#liveTherapyHours {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--accent-sage);
+  display: block;
+}
+
+#liveArtKits {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--accent-lavender);
+  display: block;
+}
+
+#liveEduFund {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--accent-gold);
+  display: block;
+}
+
+#liveArtistsCount {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--accent-cyan);
+  display: block;
+}
+
+.corporate-impact-label {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+  display: block;
+}
+
+.corporate-action-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+
+.corporate-sheet-modal {
+  max-height: 80vh;
+}
+
+/* ESG Certificate Classes (replacing inline styles) */
+.esg-cert-inner {
+  padding: 20px;
+  border: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: var(--glass-blur);
+  border-radius: var(--radius-md);
+  position: relative;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6), 0 0 30px rgba(148, 210, 189, 0.12);
+}
+
+.esg-cert-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+}
+
+.esg-cert-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-sage);
+}
+
+.esg-cert-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  margin-top: 4px;
+  color: var(--text-primary);
+}
+
+.esg-cert-reg-col {
+  text-align: right;
+}
+
+.esg-cert-reg-label {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  display: block;
+}
+
+.esg-cert-reg-num {
+  font-size: 0.75rem;
+  font-family: monospace;
+  font-weight: 700;
+  color: var(--accent-gold);
+}
+
+.esg-cert-desc {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.esg-cert-company {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.esg-cert-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.esg-cert-metric-box {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-sm);
+  padding: 10px;
+  text-align: center;
+}
+
+.esg-cert-metric-val {
+  font-size: 1.25rem;
+  font-weight: 800;
+  display: block;
+}
+
+.esg-cert-metric-val.val-sage {
+  color: var(--accent-sage);
+}
+
+.esg-cert-metric-val.val-lavender {
+  color: var(--accent-lavender);
+}
+
+.esg-cert-metric-val.val-gold {
+  font-size: 1.05rem;
+  color: var(--accent-gold);
+}
+
+.esg-cert-metric-label {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+}
+
+
+.esg-cert-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.esg-cert-pub-label {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  display: block;
+}
+
+.esg-cert-pub-name {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.esg-cert-date-col {
+  text-align: right;
+}
+
+.esg-cert-date-val {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+/* Print Stylesheet for ESG Certificate */
+@media print {
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  .app-header,
+  .bottom-nav-container,
+  .no-print,
+  .ambient-background {
+    display: none !important;
+  }
+
+  .app-shell {
+    box-shadow: none !important;
+    border: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+
+  .esg-cert-inner {
+    background: #fff !important;
+    color: #000 !important;
+    border: 2px solid #000 !important;
+  }
+}
+
+/* ==========================================================================
+   HIGH CONTRAST — Corporate / ESG Generator
+   ========================================================================== */
+body.high-contrast .esg-generator-panel,
+body.high-contrast .esg-form-card,
+body.high-contrast .esg-preview-card {
+  background: var(--bg-secondary);
+  border-color: var(--glass-border);
+}
+
+body.high-contrast .esg-generator-title,
+body.high-contrast .esg-form-label,
+body.high-contrast .esg-preview-title,
+body.high-contrast .esg-cert-title {
+  color: var(--text-primary);
+}
+
+body.high-contrast .esg-form-hint,
+body.high-contrast .esg-cert-subtitle,
+body.high-contrast .esg-cert-date-val {
+  color: var(--text-secondary);
+}
+
+body.high-contrast .esg-form-input,
+body.high-contrast .esg-form-select {
+  border-color: var(--glass-border);
+  color: var(--text-primary);
+  background: var(--glass-bg-subtle);
+}
+
+body.high-contrast .esg-accent-text,
+body.high-contrast .esg-badge {
+  color: var(--accent-sage);
+}
+
+body.high-contrast .esg-submit-btn {
+  border-color: var(--accent-sage);
+}
