@@ -30,8 +30,10 @@ import type { SliderArtwork } from "@/data/mock-home";
 import BaseLoadingState from "@/components/base/BaseLoadingState.vue";
 import BaseEmptyState from "@/components/base/BaseEmptyState.vue";
 import BaseErrorState from "@/components/base/BaseErrorState.vue";
+import SponsorSliderRow from "@/components/home/SponsorSliderRow.vue";
 import { usePortalCuration } from "@/composables/usePortalCuration";
 import { usePortalBanners } from "@/composables/usePortalBanners";
+import { useHomeSponsors } from "@/composables/useHomeSponsors";
 
 const router = useRouter();
 const { t } = useI18n();
@@ -86,6 +88,14 @@ const {
   init: initFeatured,
 } = useHomeFeaturedArtists();
 
+const {
+  sponsors,
+  loading: sponsorsLoading,
+  error: sponsorsError,
+  reload: reloadSponsors,
+  init: initSponsors,
+} = useHomeSponsors();
+
 const stageImage = ref("");
 const stageArtworkId = ref("");
 const arOpen = ref(false);
@@ -111,7 +121,7 @@ watch(
 );
 
 onMounted(() => {
-  void Promise.all([initPortal(), initFeatured(), initBanners()]);
+  void Promise.all([initPortal(), initFeatured(), initBanners(), initSponsors()]);
 });
 
 function openArtworkFromId(id: string, slug: string, cardEl: HTMLElement, imgEl: HTMLImageElement) {
@@ -218,42 +228,51 @@ function onArRent() {
             @open-ar="openAr"
             @select="onSpotlightSelect"
           />
+        </section>
 
-          <section class="new-artwork-section" :aria-label="t('home.section.newArtworkAria')">
-            <HomeSectionHeader :title="t('home.section.newArtwork')" :subtitle="t('home.section.newArtworkSub')" link-to="/artworks" :link-label="t('home.link.viewMore')" header-class="home-header-spaced-lg" />
-            <BaseLoadingState v-if="newArtLoading" variant="inline" :message="t('home.loadingSection')" />
-            <BaseErrorState v-else-if="newArtError" :message="newArtError" compact @retry="reloadNewArt" />
-            <BaseEmptyState
-              v-else-if="newArtEmpty"
-              icon="ri-brush-line"
-              compact
-              :title="t('home.empty.newArt.title')"
-              :description="t('home.empty.section.subtitle')"
-            />
-            <NewArtworkRow v-else-if="newArt.length" :items="newArt" variant="square" overlay-mode @select="onArtworkSelect" />
-          </section>
+        <SponsorSliderRow
+          :sponsors="sponsors"
+          :loading="sponsorsLoading"
+          :error="sponsorsError"
+          @retry="reloadSponsors"
+        />
 
-          <section :aria-label="t('home.section.foundHavenAria')">
-            <HomeSectionHeader :title="t('home.section.foundHaven')" :subtitle="t('home.section.foundHavenSub')" link-to="/artworks" :link-label="t('home.link.viewMore')" header-class="home-header-spaced-sm" />
-            <BaseLoadingState v-if="foundHavenLoading" variant="inline" :message="t('home.loadingSection')" />
-            <BaseErrorState v-else-if="foundHavenError" :message="foundHavenError" compact @retry="reloadFoundHaven" />
-            <BaseEmptyState
-              v-else-if="foundHavenEmpty"
-              icon="ri-landscape-line"
-              compact
-              :title="t('home.empty.foundHaven.title')"
-              :description="t('home.empty.section.subtitle')"
-            />
-            <NewArtworkRow v-else-if="foundHaven.length" :items="foundHaven" variant="portrait" overlay-mode @select="onArtworkSelect" />
-          </section>
-
-          <StaticBanner
-            v-if="bannerMid"
-            :src="bannerMid"
-            :alt="bannerMidAlt ?? t('home.banner.midAlt')"
-            variant="mid"
+        <section class="new-artwork-section" :aria-label="t('home.section.newArtworkAria')">
+          <HomeSectionHeader :title="t('home.section.newArtwork')" :subtitle="t('home.section.newArtworkSub')" link-to="/artworks" :link-label="t('home.link.viewMore')" header-class="home-header-spaced-lg" />
+          <BaseLoadingState v-if="newArtLoading" variant="inline" :message="t('home.loadingSection')" />
+          <BaseErrorState v-else-if="newArtError" :message="newArtError" compact @retry="reloadNewArt" />
+          <BaseEmptyState
+            v-else-if="newArtEmpty"
+            icon="ri-brush-line"
+            compact
+            :title="t('home.empty.newArt.title')"
+            :description="t('home.empty.section.subtitle')"
           />
+          <NewArtworkRow v-else-if="newArt.length" :items="newArt" variant="square" overlay-mode @select="onArtworkSelect" />
+        </section>
 
+        <section :aria-label="t('home.section.foundHavenAria')">
+          <HomeSectionHeader :title="t('home.section.foundHaven')" :subtitle="t('home.section.foundHavenSub')" link-to="/artworks" :link-label="t('home.link.viewMore')" header-class="home-header-spaced-sm" />
+          <BaseLoadingState v-if="foundHavenLoading" variant="inline" :message="t('home.loadingSection')" />
+          <BaseErrorState v-else-if="foundHavenError" :message="foundHavenError" compact @retry="reloadFoundHaven" />
+          <BaseEmptyState
+            v-else-if="foundHavenEmpty"
+            icon="ri-landscape-line"
+            compact
+            :title="t('home.empty.foundHaven.title')"
+            :description="t('home.empty.section.subtitle')"
+          />
+          <NewArtworkRow v-else-if="foundHaven.length" :items="foundHaven" variant="portrait" overlay-mode @select="onArtworkSelect" />
+        </section>
+
+        <StaticBanner
+          v-if="bannerMid"
+          :src="bannerMid"
+          :alt="bannerMidAlt ?? t('home.banner.midAlt')"
+          variant="mid"
+        />
+
+        <section class="discover-section" :aria-label="t('home.section.discover')">
           <HomeSectionHeader :title="t('home.section.discover')" link-to="/artworks" :link-label="t('home.link.viewMore')" header-class="home-artist-section-title" />
           <BaseLoadingState v-if="bentoLoading" variant="inline" :message="t('home.loadingSection')" />
           <BaseErrorState v-else-if="bentoError" :message="bentoError" compact @retry="reloadBento" />

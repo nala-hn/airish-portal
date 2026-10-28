@@ -104,7 +104,7 @@ function onAvatarError(message: string) {
 
 async function logout() {
   await auth.logout();
-  await router.replace("/login");
+  await router.replace("/");
 }
 
 function onTabChange(tab: UserTabId) {

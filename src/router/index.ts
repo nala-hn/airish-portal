@@ -17,12 +17,19 @@ const routes = [
   { path: "/forgot-password", name: "forgot-password", component: () => import("../pages/ForgotPasswordPage.vue"), meta: { guest: true } },
   { path: "/reset-password", name: "reset-password", component: () => import("../pages/ResetPasswordPage.vue"), meta: { guest: true } },
   { path: "/me", name: "profile", component: () => import("../pages/ProfilePage.vue"), meta: { requiresAuth: true } },
+  { path: "/:pathMatch(.*)*", redirect: "/" },
 ];
 
 const router = createRouter({ history: createWebHistory(), routes });
 
-router.beforeEach(async (to) => {
+router.beforeEach(async (to, from) => {
   const auth = useAuthStore();
+
+  // Saat pertama kali membuka website, jika browser membuka halaman login/register tanpa query redirect, arahkan ke home ("/")
+  if (!from.name && ["login", "register"].includes(String(to.name)) && !to.query.redirect) {
+    return { name: "home" };
+  }
+
   if (to.meta.requiresAuth) {
     const sessionOk = await auth.ensureSession();
     if (!sessionOk) return { name: "login", query: { redirect: to.fullPath } };

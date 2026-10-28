@@ -44,15 +44,18 @@ configureApiClientAuth({
   clearSession: () => useAuthStore(pinia).sessionExpired(),
   onSessionExpired: () => {
     const auth = useAuthStore(pinia);
+    const wasLoggedIn = auth.isLoggedIn;
     auth.sessionExpired();
 
-    useToastStore(pinia).warning("Sesi Anda telah berakhir. Silakan masuk kembali.", {
-      title: "Sesi Berakhir",
-      duration: 5000,
-    });
+    if (wasLoggedIn) {
+      useToastStore(pinia).warning("Sesi Anda telah berakhir. Silakan masuk kembali.", {
+        title: "Sesi Berakhir",
+        duration: 5000,
+      });
+    }
 
     const route = router.currentRoute.value;
-    if (route.meta.requiresAuth && route.name !== "login") {
+    if (route.meta?.requiresAuth && route.name !== "login") {
       void router.push({ name: "login", query: { redirect: route.fullPath } });
     }
   },

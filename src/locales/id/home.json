@@ -3,6 +3,9 @@
   "home.section.ourArtistAria": "Sorotan Seniman Cilik",
   "home.section.artSpotlight": "SOROTAN KARYA",
   "home.section.artSpotlightAria": "Sorotan Karya",
+  "home.section.sponsors": "DIDUKUNG OLEH",
+  "home.section.sponsors.subtittle": "Terima kasih atas kepercayaan dan dukungannya",
+  "home.section.sponsorsAria": "Mitra dan Sponsor",
   "home.section.newArtwork": "KARYA TERBARU",
   "home.section.newArtworkSub": "Karya Terbaru Terkurasi",
   "home.section.newArtworkAria": "Karya Terbaru",
@@ -17,10 +20,8 @@
   "home.link.curatorSelection": "Pilihan Kurator",
   "home.banner.midAlt": "Hari Keanekaragaman Budaya Dunia",
   "home.banner.footerAlt": "We Rise by Lifting Others",
-
   "home.loadingArtists": "Memuat seniman",
   "home.loadingSection": "Memuat bagian",
-
   "home.empty.artists.title": "Belum ada seniman unggulan",
   "home.empty.artists.subtitle": "Cek kembali nanti",
   "home.empty.spotlight.title": "Belum ada sorotan karya",

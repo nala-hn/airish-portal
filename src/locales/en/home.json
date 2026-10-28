@@ -3,6 +3,9 @@
   "home.section.ourArtistAria": "Young Artist Spotlight",
   "home.section.artSpotlight": "Art Spotlight",
   "home.section.artSpotlightAria": "Featured Artworks",
+  "home.section.sponsors": "SUPPORTED BY",
+  "home.section.sponsors.subtittle": "Thank you for your trust and support",
+  "home.section.sponsorsAria": "Supporting Partners and Sponsors",
   "home.section.newArtwork": "NEW ARTWORK",
   "home.section.newArtworkSub": "Latest Curated Works",
   "home.section.newArtworkAria": "New Artwork",
@@ -17,10 +20,8 @@
   "home.link.curatorSelection": "Curator's Selection",
   "home.banner.midAlt": "World Day for Cultural Diversity",
   "home.banner.footerAlt": "We Rise by Lifting Others",
-
   "home.loadingArtists": "Loading artists",
   "home.loadingSection": "Loading section",
-
   "home.empty.artists.title": "No featured artists",
   "home.empty.artists.subtitle": "Check back later",
   "home.empty.spotlight.title": "No spotlight artworks",

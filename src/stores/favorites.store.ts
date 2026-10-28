@@ -75,17 +75,12 @@ export const useFavoritesStore = defineStore("favorites", () => {
     if (!authService.hasSession()) {
       toast.warning("Silakan masuk (login) terlebih dahulu untuk menyimpan artwork ke favorit.", {
         title: "Perlu Masuk",
-        duration: 5000,
-        action: {
-          label: "Masuk Sekarang",
-          onClick: () => {
-            const currentRoute = router.currentRoute.value;
-            void router.push({
-              name: "login",
-              query: { redirect: currentRoute.fullPath },
-            });
-          },
-        },
+        duration: 4000,
+      });
+      const currentRoute = router.currentRoute.value;
+      void router.push({
+        name: "login",
+        query: { redirect: currentRoute.fullPath },
       });
       return false;
     }

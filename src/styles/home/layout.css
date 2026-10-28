@@ -340,6 +340,10 @@
   gap: 20px;
 }
 
+.main-content>.sponsor-slider-section {
+  margin-block: -20px;
+}
+
 /* Search Section (Default Tersembunyi, Tampil Saat Icon Search Diklik) */
 .search-section {
   display: none;
