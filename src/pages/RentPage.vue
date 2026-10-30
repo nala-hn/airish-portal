@@ -16,6 +16,7 @@ import type { ArtworkPurchaseRecord } from "@/types/artwork-purchase";
 import { extractErrorMessage } from "@/lib/api-error";
 import RentalStatementSection from "@/components/domain/RentalStatementSection.vue";
 import { statementService } from "@/services/statement.service";
+import { useSeo, buildArtworkJsonLd } from "@/composables/useSeo";
 
 const route = useRoute();
 const router = useRouter();
@@ -58,6 +59,20 @@ const canBuy = computed(
 const canRent = computed(() => artwork.value?.isForRent !== false);
 
 const buyPrice = computed(() => Number(artwork.value?.priceSell ?? 0));
+
+useSeo(() =>
+  artwork.value
+    ? {
+        title: `${mode.value === "buy" ? "Beli Lukisan" : "Sewa Lukisan"} ${artwork.value.title} — Karya ${artwork.value.artistName}`,
+        description: `Checkout ${mode.value === "buy" ? "pembelian hak milik" : "penyewaan bulanan"} karya seni inklusif "${artwork.value.title}" oleh ${artwork.value.artistName} (${artwork.value.artistSpecialty}). Termasuk kurir white-glove, asuransi all-risk, dan dampak terapi ABK terukur.`,
+        image: artwork.value.image,
+        imageAlt: artwork.value.visualA11yDescription || artwork.value.title,
+        canonicalPath: `/rent/${artwork.value.slug}`,
+        type: "product",
+        jsonLd: buildArtworkJsonLd(artwork.value),
+      }
+    : null,
+);
 
 // Buy-only artworks cannot be rented: force buy mode once the artwork is loaded.
 watch(canRent, (rentable) => {

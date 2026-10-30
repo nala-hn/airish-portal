@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from "vue";
+import { useRoute } from "vue-router";
 import { storeToRefs } from "pinia";
 import AppHeader from "@/components/layout/AppHeader.vue";
 import GallerySectionHeader from "@/components/artworks/GallerySectionHeader.vue";
@@ -27,6 +28,7 @@ import { usePortalBanners } from "@/composables/usePortalBanners";
 import type { GalleryFilterKey } from "@/types/artwork";
 
 const { t } = useI18n();
+const route = useRoute();
 const ui = useUiStore();
 const { searchQuery } = storeToRefs(ui);
 const activeFilter = ref<GalleryFilterKey>("all");
@@ -66,6 +68,10 @@ const {
 } = usePortalBanners();
 
 onMounted(() => {
+  if (typeof route.query.q === "string" && route.query.q.trim()) {
+    ui.searchQuery = route.query.q.trim();
+    ui.searchOpen = true;
+  }
   void Promise.all([init(), initBanners()]);
 });
 

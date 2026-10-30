@@ -20,6 +20,7 @@ const emit = defineEmits<{ select: [payload: ArtistPinSelectPayload]; imageLoad:
 const { t } = useI18n();
 
 function onClick(e: MouseEvent) {
+  e.preventDefault();
   const cardEl = e.currentTarget as HTMLElement;
   const imgEl = cardEl.querySelector<HTMLImageElement>(".artist-pin-img");
   if (!imgEl) return;
@@ -28,8 +29,8 @@ function onClick(e: MouseEvent) {
 </script>
 
 <template>
-  <button
-    type="button"
+  <a
+    :href="`/artists?view=${encodeURIComponent(artist.slug)}`"
     class="artist-pin-card"
     :data-artist-id="artist.id"
     :data-ratio="ratio"
@@ -63,5 +64,5 @@ function onClick(e: MouseEvent) {
         </div>
       </div>
     </div>
-  </button>
+  </a>
 </template>

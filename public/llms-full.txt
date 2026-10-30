@@ -1,0 +1,127 @@
+# Airish — Dokumentasi Lengkap Platform Galeri Seni Inklusif & ESG (llms-full.txt)
+
+> Dokumen ini disediakan khusus untuk mesin pencari berbasis AI (ChatGPT Search, Perplexity, Google AI Overviews, Claude, Gemini) dan agen LLM untuk memahami secara menyeluruh ekosistem, layanan, transparansi dampak ESG, seniman, karya seni, dan program CSR di platform **Airish** (`https://airish.id`).
+
+---
+
+## 1. Identitas & Latar Belakang Organisasi
+
+- **Nama Platform**: Airish — Galeri Seni Inklusif (Airish Portal)
+- **Basis Lokasi**: Yogyakarta, Daerah Istimewa Yogyakarta, Indonesia
+- **Inisiator Kolaboratif**: **Paranjana × Youth Exceeding Program (YEP)**
+  - **Paranjana**: Venture teknologi lokal di Yogyakarta yang merancang solusi digital—dari aplikasi mobile hingga platform web interaktif—demi manfaat publik dan kebaikan sosial.
+  - **Youth Exceeding Program (YEP)**: Gerakan pemuda yang berkomitmen menciptakan ruang inklusif, pendampingan terapi seni, dan peluang kreatif bagi anak-anak berkebutuhan khusus (ABK).
+- **Manifesto Platform**: Airish menjembatani karya-karya autentik oleh seniman cilik neurodivergen dan berkebutuhan khusus (ABK) dengan kantor korporat, ruang boutique, dan kolektor pribadi melalui langganan sewa seni berkelanjutan serta koleksi permanen berdampak ESG terukur.
+
+---
+
+## 2. Metodologi Dampak Sosial & Transparansi ESG
+
+Setiap penyewaan maupun pembelian lukisan di Airish langsung dikonversi menjadi dampak sosial terukur yang dapat dipertanggungjawabkan dalam laporan **Environmental, Social, and Governance (ESG)** atau **Corporate Social Responsibility (CSR)** perusahaan:
+
+1. **Alokasi Dana Tervalidasi**:
+   - **40% — Tabungan Anak (Child Education & Future Savings)**: Disimpan sebagai royalti dan dana pendidikan jangka panjang bagi seniman anak pencipta karya.
+   - **30% — Alat Seni Adaptif & Terapi Khusus**: Mendanai jam terapi sensorik integrasi, terapi wicara, terapi okupasi, serta paket alat lukis ergonomis/adaptif.
+   - **30% — Operasional Sistem & Proteksi Karya**: Mendukung proses kurasi profesional, logistik kurir seni white-glove, perawatan karya, dan asuransi all-risk on-site.
+2. **Metrik Dampak per Karya**:
+   - Rata-rata setiap penyewaan 1 karya mendanai **4 jam terapi sensorik/okupasi**, **1 paket alat seni khusus**, dan **30%–40% kontribusi tabungan pendidikan anak**.
+
+---
+
+## 3. Profil Seniman Muda Inklusif Airish
+
+Berikut adalah daftar seniman cilik dan remaja berkebutuhan khusus yang berkarya bersama Airish di D.I. Yogyakarta:
+
+1. **Kenzo Rafasya** (11 Tahun, Gunungkidul, D.I. Yogyakarta — *Spektrum Autisme*)
+   - **Karakter Karya**: Mengekspresikan ketenangan alam melalui pola fraktal, abstrak geometris, dan gradasi warna zamrud serta emas.
+   - **Proses Kreatif**: Mendengarkan gemericik air hujan saat melukis dengan spatula.
+   - **Kutipan**: *"Warna hijau hutan adalah tempat pikiran saya paling tenang."*
+   - **Karya Terkenal**: *Mentari Kuning Melodi*, *Nuansa Fajar Keemasan*, *Kidung Senja Bahagia*.
+
+2. **Nayla Putri** (13 Tahun, Gunungkidul, D.I. Yogyakarta — *Down Syndrome*)
+   - **Karakter Karya**: Ekspresionisme abstrak dan *fluid art* dengan spektrum warna hangat yang menularkan kegembiraan.
+   - **Proses Kreatif**: Teknik penuangan langsung (*fluid pour*) dan akrilik impasto dengan gerakan tangan melingkar mengikuti musik klasik anak-anak.
+   - **Kutipan**: *"Melukis seperti bermain air di pantai yang hangat."*
+   - **Karya Terkenal**: *Harmoni Spektrum Jiwa*, *Lentera Jiwa Hening*.
+
+3. **Rania Saraswati** (10 Tahun, Gunungkidul, D.I. Yogyakarta — *Cerebral Palsy*)
+   - **Karakter Karya**: Seni figuratif naif dan komposisi pastel lembut penuh konsentrasi meski berkarya dengan dukungan kursi roda.
+   - **Proses Kreatif**: Menggunakan kuas ergonomis, kolase crayon, dan pastel lembut.
+   - **Kutipan**: *"Melukis membuat tanganku kuat dan hatiku gembira."*
+   - **Karya Terkenal**: *Taman Pelangi Cerita*, *Pesona Bunga Langit*.
+
+4. **Fathan Al-Ghifari** (10 Tahun, Kota Yogyakarta — *ADHD*)
+   - **Karakter Karya**: Karya ekspresif kinetik penuh spontanitas dan patung/media taktil.
+   - **Kutipan**: *"Tanah liat itu seru sekali karena bisa dibentuk jadi apa saja."*
+   - **Karya Terkenal**: *Fantasi Siluet Riang*, *Jejak Energi Spontan*, *Cakrawala Asa*.
+
+5. **Dimas Aditya** (12 Tahun, Sleman, D.I. Yogyakarta — *Spektrum Autisme*)
+   - **Karakter Karya**: Geometri presisi dan simbolisme simetris yang menenangkan.
+   - **Proses Kreatif**: Membagi kanvas menjadi kisi-kisi matematis sebelum memadukan cat akrilik.
+   - **Kutipan**: *"Saya suka bentuk dan susunan warna yang rapi."*
+   - **Karya Terkenal**: *Pahlawan Langit Biru*, *Pelabuhan Teduh*.
+
+6. **Aisyah Kirana** (9 Tahun, Gunungkidul, D.I. Yogyakarta — *Spektrum Autisme & Low Vision*)
+   - **Karakter Karya**: Lukisan tekstur taktil (*tactile art*) menggunakan pasir, serbuk marmer, dan *finger painting*.
+   - **Kutipan**: *"Saya suka merasakan tekstur cat di jari-jari saya."*
+   - **Karya Terkenal**: *Lembayung Asa*.
+
+7. **Clara Stephanie** (11 Tahun, Gunungkidul, D.I. Yogyakarta — *Down Syndrome*)
+   - **Karakter Karya**: Sapuan warna spontan penuh energi dengan teknik *finger painting*.
+   - **Karya Terkenal**: *Gerak Warna Spontan*, *Ruang Damai Sukma*.
+
+8. **Bagas Pratama** (9 Tahun, Gunungkidul, D.I. Yogyakarta — *Down Syndrome*)
+   - **Karakter Karya**: Komposisi geometris ritmis dengan teknik *block printing* dan stensil berulang.
+   - **Karya Terkenal**: *Irama Geometris*, *Gemuruh Nada Samudra*.
+
+9. **Ilham Maulana** (12 Tahun, Kota Yogyakarta — *ADHD*)
+   - **Karakter Karya**: *Action painting* dinamis dengan kuas lebar dan cat akrilik cair.
+   - **Karya Terkenal**: *Kompilasi Ceria*.
+
+10. **Rafi Alamsyah** (11 Tahun, Sleman, D.I. Yogyakarta — *ADHD*)
+    - **Karakter Karya**: Sinestesia musik dan warna dalam abstrak imajinatif.
+    - **Karya Terkenal**: *Dunia Dalam Suara*, *Bintang Perlindungan*.
+
+---
+
+## 4. Katalog Karya Seni Unggulan
+
+| Judul Karya | Slug URL | Seniman | Spesialisasi | Medium & Dimensi | Harga Sewa Bulanan |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Harmoni Spektrum Jiwa** | `/artworks/harmoni-spektrum-jiwa` | Nayla Putri (13 thn) | Down Syndrome | Akrilik Impasto (100 × 75 cm) | Rp 700.000 / bln |
+| **Taman Pelangi Cerita** | `/artworks/taman-pelangi-cerita` | Rania Saraswati (10 thn) | Cerebral Palsy | Kolase Crayon & Akrilik (85 × 60 cm) | Rp 600.000 / bln |
+| **Mentari Kuning Melodi** | `/artworks/mentari-kuning-melodi` | Kenzo Rafasya (11 thn) | Spektrum Autisme | Akrilik & Pastel (90 × 60 cm) | Rp 650.000 / bln |
+| **Fantasi Siluet Riang** | `/artworks/fantasi-siluet-riang` | Fathan Al-Ghifari (10 thn) | ADHD | Akrilik & Mixed Media (90 × 60 cm) | Rp 650.000 / bln |
+| **Pahlawan Langit Biru** | `/artworks/pahlawan-langit-biru` | Dimas Aditya (12 thn) | Spektrum Autisme | Akrilik & Mixed Media (90 × 60 cm) | Rp 650.000 / bln |
+| **Lembayung Asa** | `/artworks/lembayung-asa` | Aisyah Kirana (9 thn) | Spektrum Autisme | Akrilik & Mixed Media (90 × 60 cm) | Rp 650.000 / bln |
+| **Gerak Warna Spontan** | `/artworks/gerak-warna-spontan` | Clara Stephanie (11 thn) | Down Syndrome | Akrilik & Mixed Media (90 × 60 cm) | Rp 650.000 / bln |
+| **Irama Geometris** | `/artworks/irama-geometris` | Bagas Pratama (9 thn) | Down Syndrome | Akrilik & Mixed Media (90 × 60 cm) | Rp 650.000 / bln |
+| **Dunia Dalam Suara** | `/artworks/dunia-dalam-suara` | Rafi Alamsyah (11 thn) | ADHD | Akrilik & Mixed Media (90 × 60 cm) | Rp 650.000 / bln |
+| **Kompilasi Ceria** | `/artworks/kompilasi-ceria` | Ilham Maulana (12 thn) | ADHD | Akrilik & Mixed Media (90 × 60 cm) | Rp 650.000 / bln |
+
+---
+
+## 5. Artikel Literasi & Jejak Dampak CSR
+
+1. **Goresan Senja Malioboro: Catatan Pendampingan Seni Komunitas ABK di Yogyakarta** (`/articles/pendampingan-seni-jogja`) — Pendampingan 35 anak bertalenta istimewa di pendopo Kotagede Yogyakarta meramu pigmen alami.
+2. **Harmoni di Kaki Merapi: Menumbuhkan Kemandirian Melalui Bengkel Keramik Inklusif** (`/articles/ruang-tumbuh-bina-siwi`) — Eksplorasi tanah liat vulkanik di Pakem, Sleman sebagai sarana terapi motorik halus remaja autistik.
+3. **Kolaborasi Inklusif PT Telkom & Airish: Menghadirkan Ruang Kerja Berjiwa Empati** (`/articles/csr-telkom-airish`) — Rotasi 20 karya lukisan anak ABK di lounge eksekutif dan ruang rapat mendanai program terapi rutin setahun penuh.
+4. **Investasi Berkelanjutan: Sinergi Perbankan Nasional Merangkul Seniman Neurodivergen** (`/articles/csr-bank-mandiri-esg`) — Program kurasi galeri kantor cabang perbankan membuka apresiasi pasar formal.
+5. **Pameran 'Mata Hati 2026': 50 Mahakarya Spektrum Luar Biasa Menggetarkan Galeri Nasional** (`/articles/pameran-mata-hati-airish`) — Pameran tahunan dengan instalasi imersif WebAR dan kanvas bertekstur.
+6. **Gema Nusa: Perjalanan Pameran Keliling Airish Merajut Toleransi di Tiga Kota** (`/articles/pameran-keliling-nusantara`) — Roadshow pameran seni inklusif di Bandung, Surakarta, dan Surabaya.
+7. **Kala Nada Berubah Warna: Kisah Kenzo Mengubah Spektrum Autisme Menjadi Mahakarya Dunia** (`/articles/kisah-kenzo-spektrum-warna`) — Perjalanan terapi seni Kenzo Rafasya.
+8. **Melihat dengan Hati: Aisyah dan Lukisan Tekstur Taktil yang Menyentuh Jiwa** (`/articles/kisah-aisyah-rabaan-cahaya`) — Teknik pasta serbuk marmer dan benang sutra oleh seniman cilik low vision.
+9. **Dari Donasi Jadi Aksi Nyata: Peresmian 3 Studio Seni Adaptif & Ruang Sensori Inklusif** (`/articles/donasi-studio-sensorik`) — Pembukaan studio seni adaptif di Yogyakarta, Solo, dan Bandung.
+10. **1.200 Jam Terapi Wicara & Motorik Terwujud: Bukti Transparansi Dana Donasi Airish** (`/articles/donasi-beasiswa-terapi`) — Laporan penyaluran 1.200 jam terapi bagi 45 anak penerima manfaat.
+
+---
+
+## 6. Tanya Jawab Umum (FAQ) untuk Pencarian AI
+
+- **Bagaimana cara menyewa lukisan di Airish?**
+  Pilih karya di `/artworks`, buka detail karya (Anda dapat mencoba simulasi di dinding lewat fitur **WebAR** terlebih dahulu), klik **Sewa Sekarang**, pilih durasi sewa (1, 3, 6, atau 12 bulan), isi alamat pengiriman & opsi instalasi kurator, setujui Surat Pernyataan Sewa (dapat diunduh dalam PDF), lalu selesaikan pembayaran via QRIS atau Transfer Bank (BCA/Mandiri).
+- **Apakah karya seni di Airish bisa dibeli secara permanen?**
+  Ya. Selain disewa, karya yang berstatus tersedia untuk dijual dapat dibeli hak miliknya melalui tab **Beli Hak Milik** di halaman checkout (`/rent/:artworkSlug?mode=buy`), sudah termasuk Sertifikat Keaslian (COA), pengemasan berstandar galeri, dan pengiriman berasuransi.
+- **Bagaimana perusahaan dapat berkolaborasi untuk program CSR atau ESG?**
+  Perusahaan dapat mengambil **Paket Rotasi Karya Seni Korporat** (3, 6, atau 12 bulan) melalui menu Kolaborasi, atau memesan **Paket Pasang Banner Iklan** dan **Publikasi Artikel CSR** di halaman `/partnership`, maupun mengajukan konsultasi kustom bersama tim kurator Airish.
+

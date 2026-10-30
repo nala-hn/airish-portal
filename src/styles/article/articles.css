@@ -64,7 +64,8 @@
   min-width: 0;
 }
 
-.articles-masonry-section button.bento-card.article-card {
+.articles-masonry-section button.bento-card.article-card,
+.articles-masonry-section a.bento-card.article-card {
   width: 100%;
   border: none;
   background: transparent;
@@ -72,6 +73,8 @@
   text-align: left;
   cursor: pointer;
   color: inherit;
+  text-decoration: none;
+  display: block;
 }
 
 .new-art-badge.audio-pill {

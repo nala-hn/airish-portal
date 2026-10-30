@@ -1,0 +1,86 @@
+# ============================================================================
+# Airish — Galeri Seni Inklusif & Sewa Lukisan Korporat ESG (https://airish.id)
+# Robots.txt — Optimized for Search Engines (Google, Bing) & AI Search Crawlers
+# ============================================================================
+
+# Default rule for all standard search engine crawlers
+User-agent: *
+Allow: /
+Allow: /artworks
+Allow: /artworks/
+Allow: /artists
+Allow: /articles
+Allow: /articles/
+Allow: /partnership
+Allow: /rent/
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /me
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /corporate/rent/
+Disallow: /api/
+
+# Google Search & Google AI Overviews
+User-agent: Googlebot
+Allow: /
+Disallow: /me
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /corporate/rent/
+
+User-agent: Google-Extended
+Allow: /
+
+# OpenAI / ChatGPT Search
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+# Perplexity AI Search
+User-agent: PerplexityBot
+Allow: /
+
+# Anthropic / Claude
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Apple Intelligence / Siri Spotlight
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Microsoft Bing & Copilot
+User-agent: Bingbot
+Allow: /
+
+# DuckDuckGo AI Assist & You.com
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+# Sitemaps & AI Knowledge Index
+Sitemap: https://airish.id/sitemap.xml
+# LLMs Context Standard (https://llmstxt.org)
+# Primary: https://airish.id/llms.txt
+# Full Context: https://airish.id/llms-full.txt
+

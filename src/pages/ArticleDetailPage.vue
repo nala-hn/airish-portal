@@ -10,6 +10,7 @@ import BaseLoadingState from "@/components/base/BaseLoadingState.vue";
 import BaseErrorState from "@/components/base/BaseErrorState.vue";
 import BaseButton from "@/components/base/BaseButton.vue";
 import { useI18n } from "@/composables/useI18n";
+import { useSeo, buildArticleJsonLd } from "@/composables/useSeo";
 
 const { t } = useI18n();
 const tts = useTextToSpeech("id-ID");
@@ -19,6 +20,23 @@ const router = useRouter();
 const slug = computed(() => String(route.params.slug));
 const { article, loading, error, reload } = useArticleDetail(slug);
 const { relatedArticles: related, loading: relatedLoading } = useArticleRelated(slug);
+
+useSeo(() =>
+  article.value
+    ? {
+        title: `${article.value.title} — Literasi Seni Inklusif Airish`,
+        description: article.value.summary,
+        image: article.value.image,
+        imageAlt: article.value.title,
+        canonicalPath: `/articles/${article.value.slug}`,
+        type: "article",
+        author: article.value.author,
+        section: article.value.category || "Seni Inklusif & CSR",
+        keywords: [article.value.title, article.value.author, article.value.category, "literasi seni inklusif", "CSR Airish"],
+        jsonLd: buildArticleJsonLd(article.value),
+      }
+    : null,
+);
 
 const bookmarked = ref(false);
 

@@ -62,7 +62,7 @@ function onCardClick(e: MouseEvent, art: GalleryArtworkCard) {
       <a
         v-for="art in col"
         :key="art.id"
-        href="#"
+        :href="`/artworks/${art.slug}`"
         class="bento-card discover-item"
         :data-art-id="art.id"
         :aria-label="t('common.aria.openDetail', { title: art.title })"

@@ -79,7 +79,7 @@ function onCardClick(e: MouseEvent, item: HomeArtworkCard | HomeLiterasiCard) {
         v-for="item in items"
         :key="item.id"
         :to="overlayMode ? undefined : itemLink(item)"
-        :href="overlayMode ? '#' : undefined"
+        :href="overlayMode ? itemLink(item) : undefined"
         class="new-art-card"
         @click="onCardClick($event, item)"
       >

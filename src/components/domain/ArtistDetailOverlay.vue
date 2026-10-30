@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, ref, watch } from "vue";
-import { useRouter } from "vue-router";
+import { useRoute, useRouter } from "vue-router";
 import type { ArtistPinSelectPayload } from "@/components/cards/ArtistPinCard.vue";
 import BaseLoadingState from "@/components/base/BaseLoadingState.vue";
 import BaseErrorState from "@/components/base/BaseErrorState.vue";
@@ -10,6 +10,8 @@ import { useUiStore } from "@/stores/ui.store";
 import { useA11ySettings, useReducedMotion } from "@/composables/useA11ySettings";
 import { useI18n } from "@/composables/useI18n";
 import { useTextToSpeech } from "@/composables/useTextToSpeech";
+import { applySeo, buildArtistJsonLd } from "@/composables/useSeo";
+import { routeSeoMap } from "@/router";
 import {
   animateMorphToHero,
   centerEnterStartRect,
@@ -21,6 +23,7 @@ import {
 } from "@/composables/useArtworkHeroMorph";
 
 const ui = useUiStore();
+const route = useRoute();
 const router = useRouter();
 const tts = useTextToSpeech("id-ID");
 
@@ -280,8 +283,31 @@ const emit = defineEmits<{ back: []; closed: [fromPopState: boolean] }>();
 
 watch(isOpen, (v) => {
   document.body.style.overflow = v ? "hidden" : "";
-  if (!v) stopVoice();
+  if (!v) {
+    stopVoice();
+    const routeName = String(route.name || "");
+    if (routeSeoMap[routeName]) applySeo(routeSeoMap[routeName]);
+  }
 });
+
+watch(
+  () => [isOpen.value, artist.value] as const,
+  ([open, art]) => {
+    if (open && art) {
+      applySeo({
+        title: `${art.name} (${art.diagnosisLabel}) — Profil Seniman Inklusif Airish`,
+        description: `${art.bio} ${art.uniqueStory || ""}`.trim(),
+        image: art.heroImage || art.avatar,
+        imageAlt: `Foto ${art.name} — Seniman Airish`,
+        canonicalPath: `/artists?view=${encodeURIComponent(art.slug)}`,
+        type: "profile",
+        keywords: [art.name, art.diagnosisLabel, art.city, "seniman ABK", ...(art.tags || [])],
+        jsonLd: buildArtistJsonLd(art),
+      });
+    }
+  },
+  { immediate: true },
+);
 
 watch(
   () => heroImage.value,

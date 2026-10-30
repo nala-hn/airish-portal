@@ -15,6 +15,7 @@ const props = defineProps<{ article: ArticleCard; aspectClass: string }>();
 const emit = defineEmits<{ select: [payload: ArticleBentoSelectPayload] }>();
 
 function onClick(e: MouseEvent) {
+  e.preventDefault();
   const cardEl = e.currentTarget as HTMLElement;
   const imgEl = cardEl.querySelector<HTMLImageElement>(".bento-card-img");
   if (!imgEl) return;
@@ -23,8 +24,8 @@ function onClick(e: MouseEvent) {
 </script>
 
 <template>
-  <button
-    type="button"
+  <a
+    :href="`/articles/${article.slug}`"
     class="bento-card article-card"
     :data-article-id="article.id"
     :aria-label="t('common.aria.openDetail', { title: article.title })"
@@ -48,5 +49,5 @@ function onClick(e: MouseEvent) {
         <span class="article-date">{{ article.date }}</span>
       </div>
     </div>
-  </button>
+  </a>
 </template>

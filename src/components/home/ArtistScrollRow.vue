@@ -9,6 +9,7 @@ defineProps<{ artists: ArtistPinCard[] }>();
 const emit = defineEmits<{ select: [payload: ArtistPinSelectPayload] }>();
 
 function onClick(e: MouseEvent, artist: ArtistPinCard) {
+  e.preventDefault();
   const cardEl = e.currentTarget as HTMLElement;
   const imgEl = cardEl.querySelector<HTMLImageElement>(".artist-avatar-img");
   if (!imgEl) return;
@@ -18,10 +19,10 @@ function onClick(e: MouseEvent, artist: ArtistPinCard) {
 
 <template>
   <div class="artist-scroll">
-    <button
+    <a
       v-for="artist in artists"
       :key="artist.id"
-      type="button"
+      :href="`/artists?view=${encodeURIComponent(artist.slug)}`"
       class="artist-avatar-item"
       :aria-label="t('common.aria.viewArtist', { name: artist.name })"
       @click="onClick($event, artist)"
@@ -30,6 +31,6 @@ function onClick(e: MouseEvent, artist: ArtistPinCard) {
         <img :src="artist.avatar" :alt="artist.name" class="artist-avatar-img" loading="lazy" />
       </div>
       <span class="artist-avatar-name">{{ artist.name.split(" ")[0] }}</span>
-    </button>
+    </a>
   </div>
 </template>

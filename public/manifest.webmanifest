@@ -1,0 +1,23 @@
+{
+  "name": "Airish — Galeri Seni Inklusif & Sewa Lukisan ESG",
+  "short_name": "Airish",
+  "description": "Platform galeri seni inklusif anak berkebutuhan khusus (ABK & neurodivergen) serta layanan sewa lukisan korporat berdampak ESG terukur di Indonesia.",
+  "lang": "id-ID",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0d111a",
+  "theme_color": "#0d111a",
+  "orientation": "portrait-primary",
+  "categories": ["art", "lifestyle", "social", "education", "business"],
+  "icons": [
+    {
+      "src": "/assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+

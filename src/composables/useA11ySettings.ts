@@ -48,7 +48,21 @@ function loadLegacy(): Partial<A11yPrefs> | null {
   };
 }
 
+function getUrlLangParam(): AppLocale | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const lang = params.get("lang")?.toLowerCase();
+    if (lang === "en") return "en";
+    if (lang === "id" || lang === "id-id") return "id";
+  } catch {
+    /* ignore */
+  }
+  return null;
+}
+
 function load(): A11yPrefs {
+  const urlLang = getUrlLangParam();
   try {
     const stored = localStorage.getItem(STORAGE_KEY);
     if (stored) {
@@ -57,7 +71,7 @@ function load(): A11yPrefs {
         ...DEFAULTS,
         ...parsed,
         fontScale: normalizeFontScale(Number(parsed.fontScale ?? DEFAULTS.fontScale)),
-        locale: parsed.locale === "en" ? "en" : "id",
+        locale: urlLang ?? (parsed.locale === "en" ? "en" : "id"),
       };
     }
   } catch {
@@ -66,10 +80,15 @@ function load(): A11yPrefs {
 
   const legacy = loadLegacy();
   if (legacy) {
-    return { ...DEFAULTS, ...legacy, fontScale: normalizeFontScale(Number(legacy.fontScale ?? 1)) };
+    return {
+      ...DEFAULTS,
+      ...legacy,
+      fontScale: normalizeFontScale(Number(legacy.fontScale ?? 1)),
+      locale: urlLang ?? DEFAULTS.locale,
+    };
   }
 
-  return { ...DEFAULTS };
+  return { ...DEFAULTS, locale: urlLang ?? DEFAULTS.locale };
 }
 
 const prefs = reactive(load()) as A11yPrefs;

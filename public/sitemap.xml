@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <!-- Core Pages -->
+  <url>
+    <loc>https://airish.id/</loc>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://airish.id/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://airish.id/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://airish.id/" />
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/artworks</loc>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://airish.id/artworks" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://airish.id/artworks?lang=en" />
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/artists</loc>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://airish.id/artists" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://airish.id/artists?lang=en" />
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/articles</loc>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://airish.id/articles" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://airish.id/articles?lang=en" />
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.90</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/partnership</loc>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://airish.id/partnership" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://airish.id/partnership?lang=en" />
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Featured Artworks -->
+  <url>
+    <loc>https://airish.id/artworks/harmoni-spektrum-jiwa</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:title>Harmoni Spektrum Jiwa — Lukisan Akrilik Impasto oleh Nayla Putri (Down Syndrome)</image:title>
+      <image:loc>https://picsum.photos/seed/spektrum-jiwa/600/800</image:loc>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://airish.id/artworks/taman-pelangi-cerita</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:title>Taman Pelangi Cerita — Kolase Crayon &amp; Akrilik oleh Rania Saraswati (Cerebral Palsy)</image:title>
+      <image:loc>https://picsum.photos/seed/taman-pelangi/600/800</image:loc>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://airish.id/artworks/mentari-kuning-melodi</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:title>Mentari Kuning Melodi — Lukisan Abstrak Geometris oleh Kenzo Rafasya (Spektrum Autisme)</image:title>
+      <image:loc>https://picsum.photos/seed/mentari-melodi/600/800</image:loc>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://airish.id/artworks/fantasi-siluet-riang</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/artworks/pahlawan-langit-biru</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/artworks/lembayung-asa</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/artworks/gerak-warna-spontan</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/artworks/irama-geometris</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/artworks/dunia-dalam-suara</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/artworks/cakrawala-asa</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- Articles & Literacy -->
+  <url>
+    <loc>https://airish.id/articles/pendampingan-seni-jogja</loc>
+    <lastmod>2026-09-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/articles/ruang-tumbuh-bina-siwi</loc>
+    <lastmod>2026-09-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/articles/csr-telkom-airish</loc>
+    <lastmod>2026-09-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/articles/csr-bank-mandiri-esg</loc>
+    <lastmod>2026-09-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/articles/pameran-mata-hati-airish</loc>
+    <lastmod>2026-09-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/articles/pameran-keliling-nusantara</loc>
+    <lastmod>2026-09-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/articles/kisah-kenzo-spektrum-warna</loc>
+    <lastmod>2026-08-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/articles/kisah-aisyah-rabaan-cahaya</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/articles/donasi-studio-sensorik</loc>
+    <lastmod>2026-08-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://airish.id/articles/donasi-beasiswa-terapi</loc>
+    <lastmod>2026-08-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+</urlset>
+

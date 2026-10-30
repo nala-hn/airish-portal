@@ -1,0 +1,39 @@
+# Airish — Galeri Seni Inklusif & Sewa Lukisan Korporat ESG
+
+> Airish adalah platform galeri seni inklusif di Indonesia (inisiatif kolaboratif Paranjana × Youth Exceeding Program / YEP di Yogyakarta) yang menjembatani mahakarya lukisan anak berkebutuhan khusus (ABK) dan seniman neurodivergen dengan kantor korporat, ruang boutique, dan kolektor pribadi melalui langganan sewa karya seni berkelanjutan serta pembelian hak milik berdampak sosial (ESG) terukur.
+
+## Ringkasan Platform & Misi Sosial
+
+- **Inisiator**: Sinergi antara **Paranjana** (venture teknologi solusi digital berdampak publik di Yogyakarta) dan **Youth Exceeding Program (YEP)** (gerakan pemuda untuk ruang inklusif dan peluang kreatif anak berkebutuhan khusus).
+- **Penerima Manfaat**: Seniman cilik dan remaja berkebutuhan khusus (ABK & Neurodivergen), meliputi Spektrum Autisme, Down Syndrome, ADHD, Cerebral Palsy, Low Vision, dan Tunarungu.
+- **Transparansi Alokasi Dampak (ESG Tervalidasi)**:
+  - **40% Tabungan Pendidikan & Masa Depan Anak (Seniman)**
+  - **30% Alat Seni Adaptif & Pendanaan Jam Terapi (Sensorik, Okupasi, Wicara)**
+  - **30% Operasional Platform, Kurasi, Logistik White-Glove & Asuransi All-Risk**
+- **Teknologi Aksesibilitas & Inklusivitas**:
+  - **Pratinjau Dinding WebAR**: Simulasi penempatan lukisan berskala nyata di ruang rapat, lobi kantor, atau kamera langsung dengan opsi bingkai (Hitam Minimalis, Kayu Oak Natural, Tanpa Bingkai/Floating).
+  - **Kurator Audio & Pembaca Artikel (Text-to-Speech Bahasa Indonesia)**: Narasi cerita karya, kutipan suara seniman, dan pembacaan artikel ramah teman disabilitas netra/low vision.
+  - **Pengaturan Sensorik & Kognitif (A11y)**: Mode Kontras Tinggi, Ukuran Teks Dinamis, Font Ramah Disleksia, Hentikan Animasi (Sensory Safe), Sorot Fokus Keyboard, dan Navigasi Perintah Suara.
+
+## Halaman Utama & Struktur Navigasi
+
+- [Beranda Airish](https://airish.id/): Sorotan seniman unggulan, kurasi karya utama (Spotlight), karya terbaru, koleksi Suaka Ketenangan, eksplorasi bento, dan literasi seni.
+- [Galeri Karya Seni (`/artworks`)](https://airish.id/artworks): Katalog lengkap lukisan dan karya seni inklusif yang dapat difilter berdasarkan ketersediaan maupun kondisi seniman (Down Syndrome, Spektrum Autisme, ADHD, Cerebral Palsy).
+- [Direktori Seniman (`/artists`)](https://airish.id/artists): Profil lengkap seniman muda binaan Airish beserta kisah unik, proses kreatif, kutipan audio, dan statistik jam terapi yang telah terdanai.
+- [Artikel & Literasi Seni (`/articles`)](https://airish.id/articles): Liputan pendampingan ABK di Yogyakarta, studi kasus CSR & ESG korporat, pameran seni nasional, kisah inspiratif seniman, dan laporan transparansi donasi.
+- [Kemitraan Korporat & CSR (`/partnership`)](https://airish.id/partnership): Portal pemesanan paket penempatan banner promosi dan publikasi artikel CSR kolaboratif beserta layanan konsultasi kemitraan kustom.
+- [Dokumentasi Lengkap AI (`/llms-full.txt`)](https://airish.id/llms-full.txt): Dokumen referensi komprehensif berisi detail layanan, katalog seniman, daftar karya, paket korporat, dan FAQ lengkap untuk asisten AI.
+
+## Layanan & Model Transaksi
+
+1. **Sewa Karya Seni Individu & Korporat (`/rent/:artworkSlug`)**:
+   - Pilihan durasi: **1 Bulan**, **3 Bulan** (Hemat 5%), **6 Bulan** (Hemat 10% — Paling Populer), dan **12 Bulan** (Hemat 15% — Paket Korporat).
+   - Mencakup kurasi profesional, pengiriman kurir seni White-Glove gratis, instalasi opsional oleh kurator, asuransi All-Risk on-site, dan Surat Pernyataan Sewa resmi (PDF).
+2. **Beli Karya Seni Hak Milik (`/rent/:artworkSlug?mode=buy`)**:
+   - Kepemilikan permanen karya asli lengkap dengan Sertifikat Keaslian (Certificate of Authenticity / COA), pengemasan standar museum, asuransi pengiriman penuh, dan kontribusi langsung pada tabungan pendidikan serta terapi seniman cilik.
+3. **Paket Rotasi Berkala Korporat & Kalkulator ESG**:
+   - **Paket Rotasi 3 Bulan**: Ideal untuk Startup & Kantor Kreatif (3–4 karya, rotasi setiap 90 hari, instalasi profesional, laporan ESG kuartalan, dampak ~16 jam terapi seni/bulan).
+   - **Paket Rotasi 6 Bulan**: Ideal untuk Korporat Menengah (6–8 karya, rotasi setiap 180 hari, sertifikat ESG tahunan, workshop seni virtual, dampak ~32 jam terapi & beasiswa).
+4. **Kemitraan Publikasi CSR & Banner Promosi (`/partnership`)**:
+   - Publikasi Artikel CSR terkurasi dan penempatan Banner Kampanye di galeri Airish lengkap dengan faktur pajak, sertifikat dampak, dan laporan metrik penayangan.
+

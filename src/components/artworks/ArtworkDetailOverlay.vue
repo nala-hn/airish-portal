@@ -15,6 +15,8 @@ import WebARPreviewModal from "@/components/domain/WebARPreviewModal.vue";
 import { useA11ySettings, useReducedMotion } from "@/composables/useA11ySettings";
 import { useI18n } from "@/composables/useI18n";
 import { useTextToSpeech } from "@/composables/useTextToSpeech";
+import { applySeo, buildArtworkJsonLd } from "@/composables/useSeo";
+import { routeSeoMap } from "@/router";
 import {
   animateMorphToHero,
   centerEnterStartRect,
@@ -342,9 +344,35 @@ function toggleNarration() {
 const emit = defineEmits<{ back: []; closed: [fromPopState: boolean] }>();
 
 watch(isOpen, (v) => {
-  if (!v) tts.stop();
+  if (!v) {
+    tts.stop();
+    const routeName = String(route.name || "");
+    if (routeSeoMap[routeName]) applySeo(routeSeoMap[routeName]);
+  }
   document.body.style.overflow = v ? "hidden" : "";
 });
+
+watch(
+  () => [isOpen.value, artwork.value] as const,
+  ([open, art]) => {
+    if (open && art) {
+      applySeo({
+        title: `${art.title} — Karya ${art.artistName} (${art.artistSpecialty})`,
+        description:
+          art.curatorNotes ||
+          art.visualA11yDescription ||
+          `Sewa atau beli lukisan "${art.title}" karya ${art.artistName} (${art.artistSpecialty}). Dimensi ${art.dimensions}, medium ${art.medium}. Mendanai ${art.esgImpact.therapyHours} jam terapi sensorik ABK.`,
+        image: art.image,
+        imageAlt: `${art.title} oleh ${art.artistName}`,
+        canonicalPath: `/artworks/${art.slug}`,
+        type: "product",
+        keywords: [art.title, art.artistName, art.artistSpecialty, art.medium, art.artMovement, "sewa lukisan"],
+        jsonLd: buildArtworkJsonLd(art),
+      });
+    }
+  },
+  { immediate: true },
+);
 
 watch(
   () => artwork.value?.image,

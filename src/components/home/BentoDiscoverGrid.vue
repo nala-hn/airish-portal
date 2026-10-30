@@ -64,7 +64,7 @@ function onCardClick(e: MouseEvent, art: HomeArtworkCard) {
         v-for="art in col"
         :key="art.id"
         :to="overlayMode ? undefined : `/artworks/${art.slug}`"
-        :href="overlayMode ? '#' : undefined"
+        :href="overlayMode ? `/artworks/${art.slug}` : undefined"
         class="bento-card"
         :aria-label="t('common.aria.openDetail', { title: art.title })"
         @click="onCardClick($event, art)"

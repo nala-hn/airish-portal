@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, ref, watch } from "vue";
-import { useRouter } from "vue-router";
+import { useRoute, useRouter } from "vue-router";
 import type { ArticleBentoSelectPayload } from "@/components/cards/ArticleBentoCard.vue";
 import { getAuthorAvatar } from "@/data/mock";
 import { useArticleDetail } from "@/composables/useArticleDetail";
@@ -11,9 +11,12 @@ import BaseErrorState from "@/components/base/BaseErrorState.vue";
 import { useReducedMotion } from "@/composables/useA11ySettings";
 import { useI18n } from "@/composables/useI18n";
 import { useTextToSpeech } from "@/composables/useTextToSpeech";
+import { applySeo, buildArticleJsonLd } from "@/composables/useSeo";
+import { routeSeoMap } from "@/router";
 
 const { t } = useI18n();
 const tts = useTextToSpeech("id-ID");
+const route = useRoute();
 const router = useRouter();
 const ui = useUiStore();
 
@@ -254,8 +257,33 @@ const emit = defineEmits<{ back: []; closed: [fromPopState: boolean] }>();
 
 watch(isOpen, (v) => {
   document.body.style.overflow = v ? "hidden" : "";
-  if (!v) stopAudio();
+  if (!v) {
+    stopAudio();
+    const routeName = String(route.name || "");
+    if (routeSeoMap[routeName]) applySeo(routeSeoMap[routeName]);
+  }
 });
+
+watch(
+  () => [isOpen.value, article.value] as const,
+  ([open, art]) => {
+    if (open && art) {
+      applySeo({
+        title: `${art.title} — Literasi Seni Inklusif Airish`,
+        description: art.summary,
+        image: art.image,
+        imageAlt: art.title,
+        canonicalPath: `/articles/${art.slug}`,
+        type: "article",
+        author: art.author,
+        section: art.category || "Seni Inklusif & CSR",
+        keywords: [art.title, art.author, art.category, "literasi seni inklusif", "CSR Airish"],
+        jsonLd: buildArticleJsonLd(art),
+      });
+    }
+  },
+  { immediate: true },
+);
 
 export type ArticleDetailOverlayExpose = {
   isOpen: boolean;

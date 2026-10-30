@@ -75,7 +75,7 @@ function onOpenDetail(e: MouseEvent, art: SliderArtwork) {
         <component
           :is="overlayMode ? 'a' : 'RouterLink'"
           :to="overlayMode ? undefined : `/artworks/${art.slug}`"
-          :href="overlayMode ? '#' : undefined"
+          :href="overlayMode ? `/artworks/${art.slug}` : undefined"
           class="stacked-card-media"
           :aria-label="t('common.aria.openDetail', { title: art.title })"
           @click="onOpenDetail($event, art)"
@@ -105,7 +105,7 @@ function onOpenDetail(e: MouseEvent, art: SliderArtwork) {
             <component
               :is="overlayMode ? 'a' : 'RouterLink'"
               :to="overlayMode ? undefined : `/artworks/${art.slug}`"
-              :href="overlayMode ? '#' : undefined"
+              :href="overlayMode ? `/artworks/${art.slug}` : undefined"
               class="stacked-title-link"
               @click="onOpenDetail($event, art)"
             >
