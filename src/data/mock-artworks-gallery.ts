@@ -2,7 +2,15 @@ import type { Artwork } from "./mock";
 import { artworks, getArtistById } from "./mock";
 import { newArtworkItems, homeBanners } from "./mock-home";
 
-export type GalleryFilterKey = "all" | "available" | "down-syndrome" | "autisme" | "adhd" | "cerebral-palsy";
+export type GalleryFilterKey =
+  | "all"
+  | "available"
+  | "down-syndrome"
+  | "autisme"
+  | "adhd"
+  | "cerebral-palsy"
+  | "low-vision"
+  | "tunarungu";
 
 export interface GalleryArtworkCard {
   id: string;
@@ -28,10 +36,12 @@ export const galleryFilterChips: { id: GalleryFilterKey; labelKey: string }[] = 
   { id: "autisme", labelKey: "artworks.filter.autisme" },
   { id: "adhd", labelKey: "artworks.filter.adhd" },
   { id: "cerebral-palsy", labelKey: "artworks.filter.cerebralPalsy" },
+  { id: "low-vision", labelKey: "artworks.filter.lowVision" },
+  { id: "tunarungu", labelKey: "artworks.filter.deaf" },
 ];
 
 export const artistSpecialtyMap: Record<string, GalleryFilterKey> = {
-  aisyah: "autisme",
+  aisyah: "low-vision",
   kenzo: "autisme",
   dimas: "autisme",
   nayla: "down-syndrome",
@@ -41,6 +51,7 @@ export const artistSpecialtyMap: Record<string, GalleryFilterKey> = {
   ilham: "adhd",
   rafi: "adhd",
   rania: "cerebral-palsy",
+  surya: "tunarungu",
 };
 
 function specialtyFor(artistId: string, artistSpecialty: string): GalleryFilterKey {
@@ -50,6 +61,8 @@ function specialtyFor(artistId: string, artistSpecialty: string): GalleryFilterK
   if (s.includes("autis") || s.includes("asperger")) return "autisme";
   if (s.includes("adhd")) return "adhd";
   if (s.includes("cerebral")) return "cerebral-palsy";
+  if (s.includes("low vision") || s.includes("low-vision") || s.includes("netra")) return "low-vision";
+  if (s.includes("tunarungu") || s.includes("rungu") || s.includes("deaf")) return "tunarungu";
   return "autisme";
 }
 

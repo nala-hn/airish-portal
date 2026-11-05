@@ -94,7 +94,16 @@ export interface ArtworkRentQuote {
   totalPrice: number;
 }
 
-export type GalleryFilterKey = "all" | "available" | "rented" | "down-syndrome" | "autisme" | "adhd" | "cerebral-palsy";
+export type GalleryFilterKey =
+  | "all"
+  | "available"
+  | "rented"
+  | "down-syndrome"
+  | "autisme"
+  | "adhd"
+  | "cerebral-palsy"
+  | "low-vision"
+  | "tunarungu";
 
 export interface GalleryArtworkCard {
   id: string;

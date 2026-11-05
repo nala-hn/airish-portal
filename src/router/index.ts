@@ -14,7 +14,7 @@ export const routeSeoMap: Record<string, SeoConfig> = {
   artworks: {
     title: "Galeri Karya Lukisan Inklusif — Sewa & Koleksi Karya Seniman ABK",
     description:
-      "Jelajahi katalog lukisan dan karya seni terkurasi oleh seniman cilik berkebutuhan khusus (Down Syndrome, Spektrum Autisme, ADHD, Cerebral Palsy). Tersedia untuk sewa bulanan kantor/rumah maupun pembelian hak milik dengan WebAR.",
+      "Jelajahi katalog lukisan dan karya seni terkurasi oleh seniman cilik berkebutuhan khusus (Down Syndrome, Spektrum Autisme, ADHD, Cerebral Palsy, Low Vision, Tunarungu). Tersedia untuk sewa bulanan kantor/rumah maupun pembelian hak milik dengan WebAR.",
     canonicalPath: "/artworks",
     jsonLd: [
       buildBreadcrumbJsonLd([

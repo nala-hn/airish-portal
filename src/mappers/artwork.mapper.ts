@@ -25,6 +25,8 @@ function diagnosisToFilterKey(label: string): GalleryFilterKey {
   if (s.includes("autis") || s.includes("asperger")) return "autisme";
   if (s.includes("adhd")) return "adhd";
   if (s.includes("cerebral") || s.includes(" cp")) return "cerebral-palsy";
+  if (s.includes("low vision") || s.includes("low-vision") || s.includes("netra")) return "low-vision";
+  if (s.includes("tunarungu") || s.includes("rungu") || s.includes("deaf")) return "tunarungu";
   return "autisme";
 }
 

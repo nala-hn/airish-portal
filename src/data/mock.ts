@@ -242,8 +242,8 @@ export const artists: Artist[] = [
     gender: "female",
     age: 9,
     city: "Gunungkidul, D.I. Yogyakarta",
-    diagnosisLabel: "Spektrum Autisme",
     avatar: img("aisyah", 200, 200),
+    diagnosisLabel: "Low Vision",
     bio: "Aisyah mengeksplorasi tekstur dan warna melalui sentuhan taktil yang penuh konsentrasi.",
     uniqueStory: "Aisyah Putri mungkin hanya dapat menangkap bayangan kabur dari cahaya matahari karena kondisi low vision bawaan. Namun jemari kecilnya memiliki kepekaan sensorik luar biasa—setiap permukaan tekstur dan lapisan cat menjadi cara melihat dunia.",
     creativeProcess: "Menggunakan media tekstur pasir dan cat finger painting.",
@@ -310,6 +310,21 @@ export const artists: Artist[] = [
     audioQuoteText: "Musik dan warna selalu berjalan bersama di kepala saya.",
     stats: { artworksTotal: 5, rentedCurrently: 1, therapyHoursEarned: 85 },
     tags: ["#SynesthesiaArt", "Musik & Warna"],
+  },
+  {
+    id: "surya",
+    name: "Surya Wicaksana",
+    gender: "male",
+    age: 12,
+    city: "Bantul, D.I. Yogyakarta",
+    diagnosisLabel: "Tunarungu",
+    avatar: img("surya", 200, 200),
+    bio: "Surya mengubah keheningan menjadi harmoni warna dan komposisi ritmik yang memukau.",
+    uniqueStory: "Sebagai anak dengan disabilitas rungu wicara sejak lahir, Surya mengamati dunia dengan kepekaan visual yang sangat mendalam. Tanpa distraksi suara, ia menangkap ritme gerak dan cahaya di sekitarnya dan memindahkannya ke atas kanvas.",
+    creativeProcess: "Sapuan kuas ekspresif dan palet kontras tinggi yang menangkap getaran visual.",
+    audioQuoteText: "Mata saya mendengar warna-warna yang berbicara di kanvas.",
+    stats: { artworksTotal: 5, rentedCurrently: 2, therapyHoursEarned: 115 },
+    tags: ["#DeafArtist", "Ritme Visual"],
   },
 ];
 
@@ -381,7 +396,7 @@ export const artworks: Artwork[] = [
     curatorNotes: "Siluet riang penuh fantasi dengan palet warna vibran.",
   }),
   art("artwork-lembayung-asa", "lembayung-asa", "Lembayung Asa", "aisyah", {
-    artistName: "Aisyah Kirana", artistAge: 9, artistSpecialty: "Spektrum Autisme", image: img("lembayung"),
+    artistName: "Aisyah Kirana", artistAge: 9, artistSpecialty: "Low Vision", image: img("lembayung"),
     aspectRatio: 1.05, aspectClass: "aspect-1-05", bentoCol: 0,
     curatorNotes: "Komposisi lembut dengan nuansa asa dan harapan.",
   }),
@@ -449,6 +464,11 @@ export const artworks: Artwork[] = [
     artistName: "Rafi Alamsyah", artistAge: 11, artistSpecialty: "ADHD", image: img("bintang"),
     aspectRatio: 1.35, aspectClass: "aspect-1-35", bentoCol: 1,
     curatorNotes: "Bintang perlindungan dengan simbolisme harapan dan keamanan.",
+  }),
+    art("artwork-simfoni-sunyi", "simfoni-sunyi", "Simfoni Dalam Sunyi", "surya", {
+    artistName: "Surya Wicaksana", artistAge: 12, artistSpecialty: "Tunarungu", image: img("simfoni-sunyi"),
+    aspectRatio: 1.25, aspectClass: "aspect-1-25", bentoCol: 0,
+    curatorNotes: "Simfoni visual ritmik yang menerjemahkan dunia keheningan menjadi keindahan warna.",
   }),
 ];
 

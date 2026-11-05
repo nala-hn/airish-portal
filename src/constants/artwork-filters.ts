@@ -8,4 +8,6 @@ export const galleryFilterChips: { id: GalleryFilterKey; labelKey: string }[] = 
   { id: "autisme", labelKey: "artworks.filter.autisme" },
   { id: "adhd", labelKey: "artworks.filter.adhd" },
   { id: "cerebral-palsy", labelKey: "artworks.filter.cerebralPalsy" },
+  { id: "low-vision", labelKey: "artworks.filter.lowVision" },
+  { id: "tunarungu", labelKey: "artworks.filter.deaf" },
 ];

@@ -13,6 +13,8 @@
   "artworks.filter.autisme": "Autism Spectrum",
   "artworks.filter.adhd": "ADHD",
   "artworks.filter.cerebralPalsy": "Cerebral Palsy",
+  "artworks.filter.lowVision": "Low Vision",
+  "artworks.filter.deaf": "Deaf",
   "artworks.filterAria": "Filter artwork categories",
 
   "artworks.empty.title": "No Artworks Found",
