@@ -286,7 +286,7 @@ function onArRent() {
           <BentoDiscoverGrid v-else-if="bento.length" :artworks="bento" overlay-mode @select="onBentoSelect" />
         </section>
 
-        <section :aria-label="t('home.section.literasiAria')">
+        <!-- <section :aria-label="t('home.section.literasiAria')">
           <HomeSectionHeader :title="t('home.section.literasi')" :subtitle="t('home.section.literasiSub')" link-to="/articles" :link-label="t('home.link.viewMore')" header-class="home-header-spaced-none" />
           <BaseLoadingState v-if="literasiLoading" variant="inline" :message="t('home.loadingSection')" />
           <BaseErrorState v-else-if="literasiError" :message="literasiError" compact @retry="reloadLiterasi" />
@@ -298,7 +298,7 @@ function onArRent() {
             :description="t('home.empty.section.subtitle')"
           />
           <NewArtworkRow v-else-if="literasi.length" :items="literasi" variant="landscape" literasi overlay-mode @select="onLiterasiSelect" />
-        </section>
+        </section> -->
 
         <StaticBanner
           v-if="bannerFooter"

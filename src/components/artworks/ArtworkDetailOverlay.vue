@@ -577,7 +577,7 @@ defineExpose({
               <p id="detailCuratorNotes">{{ artwork.curatorNotes }}</p>
             </section>
 
-            <section class="detail-cascade-item" :class="{ 'is-visible': cascadeVisible }">
+            <!-- <section class="detail-cascade-item" :class="{ 'is-visible': cascadeVisible }">
               <div class="detail-esg-card">
                 <div class="detail-esg-header">
                   <span class="detail-esg-badge-title">{{ t("artworks.esg.title") }}</span>
@@ -619,7 +619,7 @@ defineExpose({
                   </div>
                 </div>
               </div>
-            </section>
+            </section> -->
 
             <section v-if="artist" class="detail-cascade-item" :class="{ 'is-visible': cascadeVisible }">
               <div class="section-header">

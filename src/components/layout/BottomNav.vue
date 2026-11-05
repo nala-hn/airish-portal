@@ -12,7 +12,7 @@ const tabs = computed(() => [
   { name: "home", path: "/", icon: "ri-home-5-line", label: t("common.nav.home") },
   { name: "artworks", path: "/artworks", icon: "ri-nft-line", label: t("common.nav.artworks") },
   { name: "artists", path: "/artists", icon: "ri-user-smile-line", label: t("common.nav.artists") },
-  { name: "articles", path: "/articles", icon: "ri-menu-5-line", label: t("common.nav.articles") },
+  // { name: "articles", path: "/articles", icon: "ri-menu-5-line", label: t("common.nav.articles") },
   { name: "me", path: "/me", icon: "ri-user-3-line", label: t("common.nav.user") },
 ]);
 

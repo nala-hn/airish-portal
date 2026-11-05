@@ -106,7 +106,7 @@ function openConsultation(packageId?: string) {
       </div>
     </section>
 
-    <EsgReportGenerator />
+    <!-- <EsgReportGenerator /> -->
 
     <CorporateInquirySheet v-model="corporateOpen" :package-id="selectedPackageId" />
   </div>
