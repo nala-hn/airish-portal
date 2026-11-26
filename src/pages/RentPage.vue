@@ -16,6 +16,7 @@ import type { ArtworkPurchaseRecord } from "@/types/artwork-purchase";
 import { extractErrorMessage } from "@/lib/api-error";
 import RentalStatementSection from "@/components/domain/RentalStatementSection.vue";
 import { statementService } from "@/services/statement.service";
+import { settingsService } from "@/services/settings.service";
 import { useSeo, buildArtworkJsonLd } from "@/composables/useSeo";
 
 const route = useRoute();
@@ -59,6 +60,30 @@ const canBuy = computed(
 const canRent = computed(() => artwork.value?.isForRent !== false);
 
 const buyPrice = computed(() => Number(artwork.value?.priceSell ?? 0));
+const packingFee = ref<number>(0);
+const totalBuyPrice = computed(() => buyPrice.value + (packingFee.value || 0));
+
+async function loadPublicSettings() {
+  try {
+    const res = await settingsService.getPublic();
+    // The public endpoint may return settings as a keyed object, while the CMS
+    // settings endpoint returns an array of { key, value } records.
+    const payload = res.data?.data as
+      | Record<string, unknown>
+      | Array<{ key?: string; value?: unknown }>
+      | undefined;
+    const fee = Array.isArray(payload)
+      ? payload.find((setting) => setting.key === "gallery_packing_fee")?.value
+      : payload?.gallery_packing_fee;
+
+    if (fee !== undefined && fee !== null) {
+      const parsedFee = Number(fee);
+      if (Number.isFinite(parsedFee) && parsedFee >= 0) packingFee.value = parsedFee;
+    }
+  } catch {
+    // fallback 0
+  }
+}
 
 useSeo(() =>
   artwork.value
@@ -149,10 +174,15 @@ async function handleSuccessDownloadPdf() {
 
 const pricing = computed(() => {
   if (!quote.value) return null;
+  const rawBase = quote.value.basePrice - quote.value.discountAmount;
+  const total = (quote.value as any).packingFee !== undefined
+    ? quote.value.totalPrice
+    : rawBase + (packingFee.value || 0);
+
   return {
     subtotal: quote.value.basePrice,
     discount: quote.value.discountAmount,
-    total: quote.value.totalPrice,
+    total,
     discountPercent: Number(quote.value.discountPercent),
   };
 });
@@ -169,7 +199,7 @@ function scrollToDurationSection() {
 }
 
 onMounted(async () => {
-  await init();
+  await Promise.all([init(), loadPublicSettings()]);
   if ((route.query.mode === "buy" || !canRent.value) && canBuy.value) {
     mode.value = "buy";
   }
@@ -539,6 +569,10 @@ async function handleConfirmPayment() {
             <span>{{ t("rent.breakdown.curation") }}</span>
             <span class="val">{{ t("rent.breakdown.free") }}</span>
           </div>
+          <div class="rent-price-row" :class="{ included: packingFee === 0 }">
+            <span>{{ t("rent.buy.packingIncluded") }}</span>
+            <span class="val">{{ packingFee > 0 ? formatIdr(packingFee) : t("rent.breakdown.free") }}</span>
+          </div>
           <div class="rent-price-row included">
             <span>{{ t("rent.breakdown.courier") }}</span>
             <span class="val">{{ t("rent.breakdown.free") }}</span>
@@ -612,9 +646,9 @@ async function handleConfirmPayment() {
             <span>{{ t("rent.buy.coaIncluded") }}</span>
             <span class="val">{{ t("rent.breakdown.free") }}</span>
           </div>
-          <div class="rent-price-row included">
+          <div class="rent-price-row" :class="{ included: packingFee === 0 }">
             <span>{{ t("rent.buy.packingIncluded") }}</span>
-            <span class="val">{{ t("rent.breakdown.free") }}</span>
+            <span class="val">{{ packingFee > 0 ? formatIdr(packingFee) : t("rent.breakdown.free") }}</span>
           </div>
           <div class="rent-price-row included">
             <span>{{ t("rent.buy.shippingIncluded") }}</span>
@@ -623,7 +657,7 @@ async function handleConfirmPayment() {
           <div class="rent-price-divider" />
           <div class="rent-price-total-row">
             <span>{{ t("rent.buy.total") }}</span>
-            <span class="total-amount">{{ formatIdr(buyPrice) }}</span>
+            <span class="total-amount">{{ formatIdr(totalBuyPrice) }}</span>
           </div>
         </div>
       </section>
@@ -700,7 +734,7 @@ async function handleConfirmPayment() {
     <div id="detailFloatingBar" class="detail-price-bar detail-cascade-item is-visible">
       <div>
         <span class="detail-price-label">{{ mode === "buy" ? t("rent.buy.footerTotal") : t("rent.footer.total") }}</span>
-        <strong id="detailPriceBar">{{ formatIdr(mode === "buy" ? buyPrice : (pricing?.total ?? 0)) }}</strong>
+        <strong id="detailPriceBar">{{ formatIdr(mode === "buy" ? totalBuyPrice : (pricing?.total ?? 0)) }}</strong>
         <span class="detail-price-unit" style="margin-left: 6px;">{{ mode === "buy" ? t("rent.buy.unit") : durationLabel(selectedMonths) }}</span>
       </div>
       <button
@@ -731,7 +765,7 @@ async function handleConfirmPayment() {
 
     <PaymentMethodModals
       v-model="paymentModalOpen"
-      :total="mode === 'buy' ? buyPrice : (pricing?.total ?? 0)"
+      :total="mode === 'buy' ? totalBuyPrice : (pricing?.total ?? 0)"
       :payment-method="selectedPayment"
       :rental-code="mode === 'buy' ? (pendingPurchase?.orderCode ?? null) : (rental?.rentalCode ?? null)"
       :confirming="confirmingPayment"
